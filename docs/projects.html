@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Research papers and applied projects in econometrics, networks and machine learning.">
 
-<title>My Portfolio – Michael Fehl</title>
+<title>Projects – Michael Fehl</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -41,10 +42,12 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-f418161beb48e0141c760e455f12af2c.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dda89cc7477444738b5551ab4c3d00c2.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-bc3bf1ceee3f1707bf7923ce8f0fe611.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-4e792f9b0c9e6f9c6d944a8b4ea55392.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-15f7fbf66fb121591c92c7b53c06b8a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-dc2ccceed57b28fffd80cc0269686b41.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -75,76 +78,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-featured-work .list');
+    const listingTargetEl = window.document.querySelector('#listing-all-projects .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-image','listing-title','listing-reading-time','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-project','listing-website','listing-knitr','listing-execute','listing-format','listing-engines','listing-language','listing-title','listing-description','listing-date','listing-image','listing-categories','listing-completed','listing-featured','listing-path','listing-outputHref','listing-date-modified','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-ongoing','listing-abstract','listing-bibliography','listing-cite-method','listing-natbiboptions',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-project","listing-website","listing-knitr","listing-execute","listing-format","listing-engines","listing-language","listing-title","listing-description","listing-date","listing-image","listing-categories","listing-completed","listing-featured","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-ongoing","listing-abstract","listing-bibliography","listing-cite-method","listing-natbiboptions"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-featured-work'] = new List('listing-featured-work', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-ongoing-projects .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-image','listing-title','listing-reading-time','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description","listing-categories"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-ongoing-projects'] = new List('listing-ongoing-projects', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-completed-projects .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-image','listing-title','listing-reading-time','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description","listing-categories"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-completed-projects'] = new List('listing-completed-projects', options);
+    window['quarto-listings']['listing-all-projects'] = new List('listing-all-projects', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -189,10 +136,169 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed fullcontent quarto-dark"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = true;
+    const darkModeDefault = authorPrefersDark;
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -208,66 +314,22 @@ window.Quarto = {
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Home</span></a>
-  </li>  
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link active" href="./projects.html" aria-current="page"> 
-<span class="menu-text">Portfolio</span></a>
+<span class="menu-text">Projects</span></a>
   </li>  
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-classes" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Classes</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-classes">    
-        <li>
-    <a class="dropdown-item" href="./classes.html">
- <span class="dropdown-text">Home</span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="./classes.html"> 
+<span class="menu-text">Class notes</span></a>
   </li>  
-        <li>
-    <a class="dropdown-item" href="./classes/R/geospatial/index.html">
- <span class="dropdown-text">Geospatial</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./classes/R/finc_ecm/index.html">
- <span class="dropdown-text">Econometrics: Time Series</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./classes/R/networks/index.html">
- <span class="dropdown-text">Networks: Concepts &amp; Algorithms</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./classes/STATA/econometrics2/index.html">
- <span class="dropdown-text">Econometrics: Panel Data</span></a>
-  </li>  
-    </ul>
-  </li>
   <li class="nav-item">
     <a class="nav-link" href="./about.html"> 
-<span class="menu-text">About Me</span></a>
+<span class="menu-text">About</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./file/Fehl_Michael_CV.pdf"> 
 <span class="menu-text">CV</span></a>
-  </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/mtfehl"> <i class="bi bi-github" role="img">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://linkedin.com/in/michael-t-fehl"> <i class="bi bi-linkedin" role="img">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="mailto:michaelthomasfehl@gmail.com"> <i class="bi bi-envelope" role="img">
-</i> 
-<span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -281,25 +343,21 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#featured-work" id="toc-featured-work" class="nav-link active" data-scroll-target="#featured-work">Featured Work</a></li>
-  <li><a href="#ongoing-projects" id="toc-ongoing-projects" class="nav-link" data-scroll-target="#ongoing-projects">Ongoing Projects</a></li>
-  <li><a href="#completed-projects" id="toc-completed-projects" class="nav-link" data-scroll-target="#completed-projects">Completed Projects</a></li>
-  </ul>
-</nav>
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(11)</span></div><div class="category" data-category="R2FtZSUyMFRoZW9yeQ==">Game Theory <span class="quarto-category-count">(4)</span></div><div class="category" data-category="TWFjaGluZSUyMExlYXJuaW5n">Machine Learning <span class="quarto-category-count">(3)</span></div><div class="category" data-category="TWFya2V0cw==">Markets <span class="quarto-category-count">(4)</span></div><div class="category" data-category="TUFUTEFC">MATLAB <span class="quarto-category-count">(4)</span></div><div class="category" data-category="TWljcm9lY29ub21pY3M=">Microeconomics <span class="quarto-category-count">(2)</span></div><div class="category" data-category="TmV0d29ya3M=">Networks <span class="quarto-category-count">(9)</span></div><div class="category" data-category="UHVibGljJTIwUG9saWN5">Public Policy <span class="quarto-category-count">(3)</span></div><div class="category" data-category="Ug==">R <span class="quarto-category-count">(3)</span></div></div></div>
+    
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
+
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">My Portfolio</h1>
+<h1 class="title">Projects</h1>
 </div>
 
+<div>
+  <div class="description">
+    Research papers and applied projects in econometrics, networks and machine learning.
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -314,323 +372,80 @@ window.Quarto = {
 </header>
 
 
-<p>Welcome to my portfolio! Here you will find my project work across domains such as public policy, econometrics, game theory, networks, and machine learning. You can explore these projects by topic or by tool, including R, MATLAB, Stata, and Python.</p>
-<hr>
-<section id="featured-work" class="level2">
-<h2 class="anchored" data-anchor-id="featured-work">Featured Work</h2>
-<div id="listing-featured-work" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="TUFUTEFCJTJDTmV0d29ya3MlMkNNYXJrZXRzJTJDR2FtZSUyMFRoZW9yeQ==" data-listing-date-sort="1783634400000" data-listing-file-modified-sort="1777934114629" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2231">
-<a href="./projects/games/final.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./images/trading_pixel_art.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Steady States: Finding Balance in a Risky World
-</h5>
-<div class="listing-reading-time card-text text-muted">12 min</div>
-<div class="listing-categories">
+<div id="listing-all-projects" class="quarto-listing quarto-listing-container-custom">
+<ul class="mf-rows list">
 
-<div class="listing-category" onclick="window.quartoListingCategory('TUFUTEFC'); return false;">MATLAB</div>
+<li data-index="0" data-categories="TUFUTEFCJTJDTmV0d29ya3MlMkNNYXJrZXRzJTJDR2FtZSUyMFRoZW9yeQ==" data-listing-date-sort="1797292800000" data-listing-file-modified-sort="1797376613064" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2231">
+  <a class="mf-row" href="./projects/games/final.html">
+    <span class="mf-y">2026</span>
+    <span class="mf-t">Steady States: Finding Balance in a Risky World<span class="mf-d">A general equilibrium model of two-agent, two-good trade</span></span>
+    <span class="mf-m">MATLAB</span>
+  </a>
+</li>
 
-<div class="listing-category" onclick="window.quartoListingCategory('TmV0d29ya3M='); return false;">Networks</div>
+<li data-index="1" data-categories="TmV0d29ya3M=" data-listing-date-sort="1777852800000" data-listing-file-modified-sort="1797376627928" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="5">
+  <a class="mf-row" href="./projects/kalman_filter/testing_kalman_filter.html">
+    <span class="mf-y">2026</span>
+    <span class="mf-t">The Kalman Filter under Misspecification<span class="mf-d">Stress-testing the Stock and Watson business-cycle factor model under heavy-tailed errors and a missing second factor. With Francesco Zucca.</span></span>
+    <span class="mf-m"></span>
+  </a>
+</li>
 
-<div class="listing-category" onclick="window.quartoListingCategory('TWFya2V0cw=='); return false;">Markets</div>
+<li data-index="2" data-categories="TmV0d29ya3MlMkNSJTJDTWFjaGluZSUyMExlYXJuaW5n" data-listing-date-sort="1772323200000" data-listing-file-modified-sort="1797376627928" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="5">
+  <a class="mf-row" href="./projects/shock_propagation/Migration_Networks_Shock_Transmission.html">
+    <span class="mf-y">2026</span>
+    <span class="mf-t">Migration Networks as a Shock Transmission Infrastructure<span class="mf-d">How a fiscal shock in one US state reaches Mexican towns through migrant networks, using the Illinois budget impasse. With Xènia Alemany Rovira.</span></span>
+    <span class="mf-m">R</span>
+  </a>
+</li>
 
-<div class="listing-category" onclick="window.quartoListingCategory('R2FtZSUyMFRoZW9yeQ=='); return false;">Game Theory</div>
+<li data-index="3" data-categories="UHVibGljJTIwUG9saWN5JTJDTmV0d29ya3MlMkNNaWNyb2Vjb25vbWljcw==" data-listing-date-sort="1768953600000" data-listing-file-modified-sort="1797376632723" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="14">
+  <a class="mf-row" href="./projects/remittances/remittances.html">
+    <span class="mf-y">Ongoing</span>
+    <span class="mf-t">Remittances as a Network Shock Absorber<span class="mf-d">Who absorbs the damages in the event of a macro-level shock in the US? The Mexican immigrant or his family living in Mexico?</span></span>
+    <span class="mf-m"></span>
+  </a>
+</li>
 
-</div>
-<div class="card-text listing-description delink">
-<p>A general equilibrium model of two-agent, two-good trade</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-categories="TmV0d29ya3M=" data-listing-date-sort="1777845600000" data-listing-file-modified-sort="1777934470083" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="5">
-<a href="./projects/kalman_filter/testing_kalman_filter.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./images/kalman_filter.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-The Kalman Filter under Misspecification
-</h5>
-<div class="listing-reading-time card-text text-muted">1 min</div>
-<div class="listing-categories">
+<li data-index="4" data-categories="UiUyQ01hY2hpbmUlMjBMZWFybmluZyUyQ1B1YmxpYyUyMFBvbGljeQ==" data-listing-date-sort="1766102400000" data-listing-file-modified-sort="1797376613066" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="91" data-listing-word-count-sort="18026">
+  <a class="mf-row" href="./projects/car_crash/car_crash_final.html">
+    <span class="mf-y">2025</span>
+    <span class="mf-t">Modeling the Impact: When Data Hits Hard<span class="mf-d">Predicting crash injury severity using penalized classification, kNN, &amp; random forests on NHTSA microdata.</span></span>
+    <span class="mf-m">R</span>
+  </a>
+</li>
 
-<div class="listing-category" onclick="window.quartoListingCategory('TmV0d29ya3M='); return false;">Networks</div>
+<li data-index="5" data-categories="TWljcm9lY29ub21pY3MlMkNQdWJsaWMlMjBQb2xpY3k=" data-listing-date-sort="1669680000000" data-listing-file-modified-sort="1797373018492" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="21" data-listing-word-count-sort="4009">
+  <a class="mf-row" href="./projects/voting/voting_paper.pdf">
+    <span class="mf-y">2022</span>
+    <span class="mf-t">Analysis of Economic Strength and Standard of Living Across Voting Systems<span class="mf-d">Evaluating the effectiveness of voting systems across the world</span></span>
+    <span class="mf-m"></span>
+  </a>
+</li>
 
-</div>
-<div class="card-text listing-description delink">
-Download PDF
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-categories="TmV0d29ya3MlMkNSJTJDTWFjaGluZSUyMExlYXJuaW5n" data-listing-date-sort="1772319600000" data-listing-file-modified-sort="1777934515749" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="5">
-<a href="./projects/shock_propagation/Migration_Networks_Shock_Transmission.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./images/shock_propagation.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Migration Networks as a Shock Transmission Infrastructure
-</h5>
-<div class="listing-reading-time card-text text-muted">1 min</div>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmV0d29ya3M='); return false;">Networks</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TWFjaGluZSUyMExlYXJuaW5n'); return false;">Machine Learning</div>
-
-</div>
-<div class="card-text listing-description delink">
-Download PDF
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="3" data-categories="TUFUTEFCJTJDTmV0d29ya3MlMkNNYXJrZXRzJTJDR2FtZSUyMFRoZW9yeQ==" data-listing-date-sort="1769986800000" data-listing-file-modified-sort="1777935864418" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="32" data-listing-word-count-sort="6248">
-<a href="./projects/games/final(1).html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./images/trading_pixel_art.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Steady States: Finding Balance in a Risky World
-</h5>
-<div class="listing-reading-time card-text text-muted">32 min</div>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('TUFUTEFC'); return false;">MATLAB</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmV0d29ya3M='); return false;">Networks</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TWFya2V0cw=='); return false;">Markets</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('R2FtZSUyMFRoZW9yeQ=='); return false;">Game Theory</div>
-
-</div>
-<div class="card-text listing-description delink">
-<p>A general equilibrium model of two-agent, two-good trade</p>
-</div>
-</div>
-</div></a>
-</div>
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div>
-</section>
-<section id="ongoing-projects" class="level2">
-<h2 class="anchored" data-anchor-id="ongoing-projects">Ongoing Projects</h2>
-<div id="listing-ongoing-projects" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="UHVibGljJTIwUG9saWN5JTJDTmV0d29ya3MlMkNNaWNyb2Vjb25vbWljcw==" data-listing-date-sort="1768950000000" data-listing-file-modified-sort="1772051753337" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="14">
-<a href="./projects/remittances/remittances.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./images/remittances.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Remittances as a Network Shock Absorber
-</h5>
-<div class="listing-reading-time card-text text-muted">1 min</div>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('UHVibGljJTIwUG9saWN5'); return false;">Public Policy</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmV0d29ya3M='); return false;">Networks</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TWljcm9lY29ub21pY3M='); return false;">Microeconomics</div>
-
-</div>
-<div class="card-text listing-description delink">
-<p>Who absorbs the damages in the event of a macro-level shock in the US? The Mexican immigrant or his family living in Mexico?</p>
-</div>
-</div>
-</div></a>
-</div>
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div>
-</section>
-<section id="completed-projects" class="level2">
-<h2 class="anchored" data-anchor-id="completed-projects">Completed Projects</h2>
-<div id="listing-completed-projects" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="TUFUTEFCJTJDTmV0d29ya3MlMkNNYXJrZXRzJTJDR2FtZSUyMFRoZW9yeQ==" data-listing-date-sort="1783634400000" data-listing-file-modified-sort="1777934114629" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2231">
-<a href="./projects/games/final.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./images/trading_pixel_art.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Steady States: Finding Balance in a Risky World
-</h5>
-<div class="listing-reading-time card-text text-muted">12 min</div>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('TUFUTEFC'); return false;">MATLAB</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmV0d29ya3M='); return false;">Networks</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TWFya2V0cw=='); return false;">Markets</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('R2FtZSUyMFRoZW9yeQ=='); return false;">Game Theory</div>
-
-</div>
-<div class="card-text listing-description delink">
-<p>A general equilibrium model of two-agent, two-good trade</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-categories="TmV0d29ya3M=" data-listing-date-sort="1777845600000" data-listing-file-modified-sort="1777934470083" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="5">
-<a href="./projects/kalman_filter/testing_kalman_filter.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./images/kalman_filter.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-The Kalman Filter under Misspecification
-</h5>
-<div class="listing-reading-time card-text text-muted">1 min</div>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmV0d29ya3M='); return false;">Networks</div>
-
-</div>
-<div class="card-text listing-description delink">
-Download PDF
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-categories="TmV0d29ya3MlMkNSJTJDTWFjaGluZSUyMExlYXJuaW5n" data-listing-date-sort="1772319600000" data-listing-file-modified-sort="1777934515749" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="5">
-<a href="./projects/shock_propagation/Migration_Networks_Shock_Transmission.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./images/shock_propagation.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Migration Networks as a Shock Transmission Infrastructure
-</h5>
-<div class="listing-reading-time card-text text-muted">1 min</div>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmV0d29ya3M='); return false;">Networks</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TWFjaGluZSUyMExlYXJuaW5n'); return false;">Machine Learning</div>
-
-</div>
-<div class="card-text listing-description delink">
-Download PDF
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="3" data-categories="TUFUTEFCJTJDTmV0d29ya3MlMkNNYXJrZXRzJTJDR2FtZSUyMFRoZW9yeQ==" data-listing-date-sort="1769986800000" data-listing-file-modified-sort="1777935864418" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="32" data-listing-word-count-sort="6248">
-<a href="./projects/games/final(1).html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./images/trading_pixel_art.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Steady States: Finding Balance in a Risky World
-</h5>
-<div class="listing-reading-time card-text text-muted">32 min</div>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('TUFUTEFC'); return false;">MATLAB</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmV0d29ya3M='); return false;">Networks</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TWFya2V0cw=='); return false;">Markets</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('R2FtZSUyMFRoZW9yeQ=='); return false;">Game Theory</div>
-
-</div>
-<div class="card-text listing-description delink">
-<p>A general equilibrium model of two-agent, two-good trade</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="4" data-categories="UiUyQ01hY2hpbmUlMjBMZWFybmluZyUyQ1B1YmxpYyUyMFBvbGljeQ==" data-listing-date-sort="1766098800000" data-listing-file-modified-sort="1783679692476" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="91" data-listing-word-count-sort="18026">
-<a href="./projects/car_crash/car_crash_final.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./images/car_crash_pixel_art.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Modeling the Impact: When Data Hits Hard
-</h5>
-<div class="listing-reading-time card-text text-muted">91 min</div>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TWFjaGluZSUyMExlYXJuaW5n'); return false;">Machine Learning</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UHVibGljJTIwUG9saWN5'); return false;">Public Policy</div>
-
-</div>
-<div class="card-text listing-description delink">
-<p>Predicting crash injury severity using penalized classification, kNN, &amp; random forests on NHTSA microdata.</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="5" data-categories="TWljcm9lY29ub21pY3MlMkNQdWJsaWMlMjBQb2xpY3k=" data-listing-date-sort="1669676400000" data-listing-file-modified-sort="1772051753350" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="21" data-listing-word-count-sort="4009">
-<a href="./projects/voting/voting_paper.pdf" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./images/voting_pixel_art.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Analysis of Economic Strength and Standard of Living Across Voting Systems
-</h5>
-<div class="listing-reading-time card-text text-muted">21 min</div>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('TWljcm9lY29ub21pY3M='); return false;">Microeconomics</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UHVibGljJTIwUG9saWN5'); return false;">Public Policy</div>
-
-</div>
-<div class="card-text listing-description delink">
-<p>Evaluating the effectiveness of voting systems across the world</p>
-</div>
-</div>
-</div></a>
-</div>
-</div>
+</ul>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 
 
 
-</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {
@@ -1033,8 +848,8 @@ Analysis of Economic Strength and Standard of Living Across Voting Systems
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p>Michael Fehl · Barcelona</p>
+</div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
@@ -1042,19 +857,19 @@ Analysis of Economic Strength and Standard of Living Across Voting Systems
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">
     <a class="nav-link" href="https://github.com/mtfehl">
-      <i class="bi bi-github" role="img">
+      <i class="bi bi-github" role="img" aria-label="GitHub">
 </i> 
     </a>
   </li>  
     <li class="nav-item compact">
     <a class="nav-link" href="https://linkedin.com/in/michael-t-fehl">
-      <i class="bi bi-linkedin" role="img">
+      <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
 </i> 
     </a>
   </li>  
     <li class="nav-item compact">
     <a class="nav-link" href="mailto:michaelthomasfehl@gmail.com">
-      <i class="bi bi-envelope" role="img">
+      <i class="bi bi-envelope" role="img" aria-label="Email">
 </i> 
     </a>
   </li>  

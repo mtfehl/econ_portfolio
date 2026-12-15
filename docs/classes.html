@@ -2,13 +2,17 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.25">
+<meta name="generator" content="quarto-1.9.36">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Lecture notes and problem sets from my MSc in Economics at the Barcelona School of Economics.">
 
-<title>Classes – Michael Fehl</title>
+<title>Class notes – Michael Fehl</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -35,17 +39,16 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dda89cc7477444738b5551ab4c3d00c2.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-bc3bf1ceee3f1707bf7923ce8f0fe611.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-628f598885c147727f3461b176aacc5f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-dark-16e990400b918c4979fa1e9001020cd5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-15f7fbf66fb121591c92c7b53c06b8a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-dc2ccceed57b28fffd80cc0269686b41.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -76,20 +79,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-class-list .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-title','listing-author','listing-image','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-project','listing-website','listing-knitr','listing-execute','listing-format','listing-engines','listing-language','listing-sidebar','listing-title','listing-listing','listing-path','listing-outputHref','listing-author','listing-image','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-meta',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
+      searchColumns: ["listing-project","listing-website","listing-knitr","listing-execute","listing-format","listing-engines","listing-language","listing-sidebar","listing-title","listing-listing","listing-path","listing-outputHref","listing-author","listing-image","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-meta"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-class-list'] = new List('listing-class-list', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -105,7 +108,7 @@ ul.task-list li input[type="checkbox"] {
 <style>html{ scroll-behavior: smooth; }</style>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -136,7 +139,7 @@ window.Quarto = {
 
 </head>
 
-<body class="nav-fixed quarto-dark"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed fullcontent quarto-dark"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -303,8 +306,6 @@ window.Quarto = {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Michael Fehl</span>
     </a>
@@ -314,66 +315,22 @@ window.Quarto = {
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Home</span></a>
-  </li>  
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="./projects.html"> 
-<span class="menu-text">Portfolio</span></a>
+<span class="menu-text">Projects</span></a>
   </li>  
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-classes" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Classes</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-classes">    
-        <li>
-    <a class="dropdown-item" href="./classes.html">
- <span class="dropdown-text">Home</span></a>
+  <li class="nav-item">
+    <a class="nav-link active" href="./classes.html" aria-current="page"> 
+<span class="menu-text">Class notes</span></a>
   </li>  
-        <li>
-    <a class="dropdown-item" href="./classes/R/geospatial/index.html">
- <span class="dropdown-text">Geospatial</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./classes/R/finc_ecm/index.html">
- <span class="dropdown-text">Econometrics: Time Series</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./classes/R/networks/index.html">
- <span class="dropdown-text">Networks: Concepts &amp; Algorithms</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./classes/STATA/econometrics2/index.html">
- <span class="dropdown-text">Econometrics: Panel Data</span></a>
-  </li>  
-    </ul>
-  </li>
   <li class="nav-item">
     <a class="nav-link" href="./about.html"> 
-<span class="menu-text">About Me</span></a>
+<span class="menu-text">About</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./file/Fehl_Michael_CV.pdf"> 
 <span class="menu-text">CV</span></a>
-  </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/mtfehl"> <i class="bi bi-github" role="img">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://linkedin.com/in/michael-t-fehl"> <i class="bi bi-linkedin" role="img">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="mailto:michaelthomasfehl@gmail.com"> <i class="bi bi-envelope" role="img">
-</i> 
-<span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -384,24 +341,27 @@ window.Quarto = {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
-    </div>
+    
 <!-- main -->
-<main class="content column-page" id="quarto-document-content">
+<main class="content" id="quarto-document-content">
 
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Classes</h1>
+<h1 class="title">Class notes</h1>
+</div>
+
+<div>
+  <div class="description">
+    Lecture notes and problem sets from my MSc in Economics at the Barcelona School of Economics.
+  </div>
 </div>
 
 
-
-<div class="quarto-title-meta column-page">
+<div class="quarto-title-meta">
 
     
   
@@ -413,91 +373,45 @@ window.Quarto = {
 </header>
 
 
+<div id="listing-class-list" class="quarto-listing quarto-listing-container-custom">
+<ul class="mf-rows two list">
 
+<li data-index="0" data-listing-file-modified-sort="1797376304906" data-listing-reading-time-sort="4" data-listing-word-count-sort="781">
+  <a class="mf-row" href="./classes/STATA/econometrics2/index.html">
+    <span class="mf-t">Econometrics: Panel Data<span class="mf-d">Pooled OLS through synthetic control, with maximum likelihood and discrete choice in between.</span></span>
+    <span class="mf-m">Stata · 20 notes</span>
+  </a>
+</li>
 
+<li data-index="1" data-listing-file-modified-sort="1797376302298" data-listing-reading-time-sort="1" data-listing-word-count-sort="130">
+  <a class="mf-row" href="./classes/R/finc_ecm/index.html">
+    <span class="mf-t">Econometrics: Time Series<span class="mf-d">Stationarity, ARMA models, forecasting, ARCH and GARCH.</span></span>
+    <span class="mf-m">R · 2 notes</span>
+  </a>
+</li>
 
+<li data-index="2" data-listing-file-modified-sort="1797376302694" data-listing-reading-time-sort="1" data-listing-word-count-sort="7">
+  <a class="mf-row" href="./classes/R/networks/index.html">
+    <span class="mf-t">Networks: Concepts &amp; Algorithms<span class="mf-d">Random graphs, community detection, cascades and machine learning on networks.</span></span>
+    <span class="mf-m">R · 3 notes</span>
+  </a>
+</li>
 
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-listing-file-modified-sort="1775238053097" data-listing-reading-time-sort="4" data-listing-word-count-sort="781">
-<div class="thumbnail"><a href="./classes/STATA/econometrics2/index.html" class="no-external">
+<li data-index="3" data-listing-file-modified-sort="1797376302502" data-listing-reading-time-sort="2" data-listing-word-count-sort="382">
+  <a class="mf-row" href="./classes/R/geospatial/index.html">
+    <span class="mf-t">Geospatial Data Science &amp; Econometric Spatial Models<span class="mf-d">Vector and raster data, Leaflet maps and spatial models with economic applications.</span></span>
+    <span class="mf-m">R · 7 notes</span>
+  </a>
+</li>
 
-<img loading="lazy" src="images/econometrics2-cover.png" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./classes/STATA/econometrics2/index.html" class="no-external">Econometrics: Panel Data</a>
-</h3>
-<div class="delink listing-description"><a href="./classes/STATA/econometrics2/index.html" class="no-external">
-<p>Theory &amp; Methodology dealing with Panel Data in Econometrics.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./classes/STATA/econometrics2/index.html" class="no-external">
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-listing-file-modified-sort="1773970072720" data-listing-reading-time-sort="1" data-listing-word-count-sort="130">
-<div class="thumbnail"><a href="./classes/R/finc_ecm/index.html" class="no-external">
-
-<img loading="lazy" src="images/time-series-cover.png" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./classes/R/finc_ecm/index.html" class="no-external">Econometrics: Time Series</a>
-</h3>
-<div class="delink listing-description"><a href="./classes/R/finc_ecm/index.html" class="no-external">
-<p>Theory &amp; Methodology dealing with Time Series data in Econometrics.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./classes/R/finc_ecm/index.html" class="no-external">
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-listing-file-modified-sort="1774122475256" data-listing-reading-time-sort="2" data-listing-word-count-sort="382">
-<div class="thumbnail"><a href="./classes/R/geospatial/index.html" class="no-external">
-
-<img loading="lazy" src="images/geospatial-cover.jpg" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./classes/R/geospatial/index.html" class="no-external">Geospatial Data Science &amp; Econometric Spatial Models</a>
-</h3>
-<div class="delink listing-description"><a href="./classes/R/geospatial/index.html" class="no-external">
-<p>Geospatial Analysis and Mapping &amp; Constructing Spatial Models with Economic Applications.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./classes/R/geospatial/index.html" class="no-external">
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="3" data-listing-file-modified-sort="1773970076174" data-listing-reading-time-sort="1" data-listing-word-count-sort="7">
-<div class="thumbnail"><a href="./classes/R/networks/index.html" class="no-external">
-
-<img loading="lazy" src="images/networks-cover.png" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./classes/R/networks/index.html" class="no-external">Networks: Concepts &amp; Algorithms</a>
-</h3>
-<div class="delink listing-description"><a href="./classes/R/networks/index.html" class="no-external">
-<p>Network &amp; Graph Theory &amp; Accompanying Algorithms</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./classes/R/networks/index.html" class="no-external">
-</a>
-</div>
-</div>
-</div>
+</ul>
 <div class="listing-no-matching d-none">No matching items</div>
-</div><a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+</div>
+
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -911,7 +825,7 @@ window.Quarto = {
     }
   });
   </script>
-<nav class="page-navigation column-page">
+<nav class="page-navigation">
   <div class="nav-page nav-page-previous">
   </div>
   <div class="nav-page nav-page-next">
@@ -924,8 +838,8 @@ window.Quarto = {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p>Michael Fehl · Barcelona</p>
+</div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
@@ -933,19 +847,19 @@ window.Quarto = {
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">
     <a class="nav-link" href="https://github.com/mtfehl">
-      <i class="bi bi-github" role="img">
+      <i class="bi bi-github" role="img" aria-label="GitHub">
 </i> 
     </a>
   </li>  
     <li class="nav-item compact">
     <a class="nav-link" href="https://linkedin.com/in/michael-t-fehl">
-      <i class="bi bi-linkedin" role="img">
+      <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
 </i> 
     </a>
   </li>  
     <li class="nav-item compact">
     <a class="nav-link" href="mailto:michaelthomasfehl@gmail.com">
-      <i class="bi bi-envelope" role="img">
+      <i class="bi bi-envelope" role="img" aria-label="Email">
 </i> 
     </a>
   </li>  
