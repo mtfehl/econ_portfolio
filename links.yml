@@ -1,19 +1,23 @@
-- title: "Geospatial Data Science & Econometric Spatial Models"
-  path: "classes/R/geospatial/index.qmd"
-  description: "Geospatial Analysis and Mapping & Constructing Spatial Models with Economic Applications."
-  image: images/geospatial-cover.jpg
-  
-- title: "Econometrics: Time Series"
-  path: "classes/R/finc_ecm/index.qmd"
-  description: "Theory & Methodology dealing with Time Series data in Econometrics."
-  image: images/time-series-cover.png
-  
-- title: "Networks: Concepts & Algorithms"
-  path: "classes/R/networks/index.qmd"
-  description: "Network & Graph Theory & Accompanying Algorithms"
-  image: images/networks-cover.png
-  
 - title: "Econometrics: Panel Data"
   path: "classes/STATA/econometrics2/index.qmd"
-  description: "Theory & Methodology dealing with Panel Data in Econometrics."
+  description: "Pooled OLS through synthetic control, with maximum likelihood and discrete choice in between."
+  meta: "Stata · 20 notes"
   image: images/econometrics2-cover.png
+
+- title: "Econometrics: Time Series"
+  path: "classes/R/finc_ecm/index.qmd"
+  description: "Stationarity, ARMA models, forecasting, ARCH and GARCH."
+  meta: "R · 2 notes"
+  image: images/time-series-cover.png
+
+- title: "Networks: Concepts & Algorithms"
+  path: "classes/R/networks/index.qmd"
+  description: "Random graphs, community detection, cascades and machine learning on networks."
+  meta: "R · 3 notes"
+  image: images/networks-cover.png
+
+- title: "Geospatial Data Science & Econometric Spatial Models"
+  path: "classes/R/geospatial/index.qmd"
+  description: "Vector and raster data, Leaflet maps and spatial models with economic applications."
+  meta: "R · 7 notes"
+  image: images/geospatial-cover.jpg

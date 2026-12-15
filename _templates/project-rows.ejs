@@ -1,0 +1,15 @@
+```{=html}
+<ul class="mf-rows list">
+<% const tools = ['R', 'Stata', 'MATLAB', 'Python']; %>
+<% for (const item of items) { %>
+<% const used = (item.categories || []).filter(c => tools.includes(c)); %>
+<li <%= metadataAttrs(item) %>>
+  <a class="mf-row" href="<%- item.path %>">
+    <span class="mf-y"><%= item.ongoing ? 'Ongoing' : (item.date || '') %></span>
+    <span class="mf-t"><%= item.title %><% if (item.description) { %><span class="mf-d"><%= item.description %></span><% } %></span>
+    <span class="mf-m"><%= used.join(' · ') %></span>
+  </a>
+</li>
+<% } %>
+</ul>
+```

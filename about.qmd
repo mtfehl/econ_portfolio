@@ -1,54 +1,46 @@
 ---
 title: "Michael Fehl"
+subtitle: "MSc Economics candidate, Barcelona School of Economics"
 image: images/profile_pic.jpg
 toc: false
-format:
-  html:
-    theme: darkly
-    css: styles.css
 about:
-  template: trestles  
+  template: trestles
+  image-width: 14em
+  image-shape: rounded
   links:
     - icon: linkedin
       text: LinkedIn
       href: https://linkedin.com/in/michael-t-fehl
     - icon: github
-      text: Github
+      text: GitHub
       href: https://github.com/mtfehl
     - icon: envelope
       text: Email
       href: mailto:michaelthomasfehl@gmail.com
+    - icon: file-earmark-text
+      text: CV
+      href: file/Fehl_Michael_CV.pdf
 ---
 
-## About Me
+I'm finishing an MSc in Economics at the Barcelona School of Economics, after a BSc in Economics at UNC Chapel Hill. My work sits where causal inference meets networks: how a policy or economic shock in one place reaches people somewhere else, and how to measure it with real data.
 
-**BSc in Economics** from **UNC Chapel Hill**.
+I care about methods that inform policy, and about showing results clearly, which is why I spend a lot of time on data visualisation. Outside of work you'll find me following FC Barcelona, hiking, or reading at the beach.
 
-**MSc Economics Candidate @ Barcelona School of Economics**
+## Currently working on
 
-Currently, I am pursuing my Master's in Economics at the Barcelona School of Economics. My research interests revolve around game theory, causal inference, public policy, and network analysis. 
+- **Thesis:** the effect of macro-level shocks on remittances between the US and Mexico, with difference-in-differences in Stata.
+- **Geospatial migration networks:** mapping migration between Mexico and the US in R and how it responds to US policy shocks.
+- **Shock propagation:** how economic shocks spread through migration networks via connected origin cities, using network machine learning.
+- **Data engineering:** combining tabular, text and time series data in Python into SQL databases for machine learning models.
 
-I am passionate about applying econometric methods to real-world datasets to inform policy decisions and drive change. I believe that through data, we can uncover hidden patterns and extract valuable insights that help us better understand the world around us, such that we can strive to generate positive change.
+## Research interests
 
-Beyond core economics, I am also deeply interested in dynamic data visualizations and machine learning methods. I like to spend my free time supporting FC Barcelona, going on hikes, or reading at the beach.
+- Causal inference and policy evaluation
+- Networks and strategic interaction
+- Machine learning
+- Game theory
 
----
+## Toolkit
 
-### Ongoing Projects
-
-* **Thesis:** Analyzing the effects of macro-level shocks on remittance transfers between the USA and Mexico, using Dif-in-Difs methodology in Stata
-* **Project:** Geospatial analysis of migration networks: visualizing spatial migration patterns between Mexico & USA using R and responsiveness to US policy shocks
-* **Project**: Investigating economic shocks propagated through migration networks via a connected origin city using network machine learning
-* **Project:** Aggregating tabular, text, and time series data in Python to manually construct SQL databases for ML models 
-
-### Toolkit
-
-* **Languages:** R, Python, MATLAB, Stata
-* **Tools:** Quarto, SQL, $\LaTeX$, SCSS, Git
-
-### Research Interests
-
-* Causal Inference and Policy Evaluation
-* Networks and Strategic Interaction
-* Machine Learning
-* Game Theory
+- **Languages:** R, Stata, Python, MATLAB
+- **Tools:** SQL, Quarto, LaTeX, Git, SCSS

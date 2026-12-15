@@ -20,61 +20,30 @@ website:
   back-to-top-navigation: true
   
   page-footer:
+    left: "Michael Fehl · Barcelona"
     right:
       - icon: github
         href: https://github.com/mtfehl
+        aria-label: GitHub
       - icon: linkedin
         href: https://linkedin.com/in/michael-t-fehl
+        aria-label: LinkedIn
       - icon: envelope
         href: "mailto:michaelthomasfehl@gmail.com"
+        aria-label: Email
 
   navbar:
-    left:
-      - text: "Home"
-        href: index.qmd
-      - text: "Portfolio"
-        href: projects.qmd
-      - text: "Classes"
-        menu:
-          - text: "Home"
-            href: classes.qmd
-          - text: "Geospatial"
-            href: classes/R/geospatial/index.qmd
-          - text: "Econometrics: Time Series"
-            href: classes/R/finc_ecm/index.qmd
-          #- text: "Nowcasting & Forecasting"
-          #  href: classes/R/forecasting/index.qmd  
-          - text: "Networks: Concepts & Algorithms"
-            href: classes/R/networks/index.qmd
-          #- text: "Latent Network Modeling"
-          #  href: classes/R/latent_networks/index.qmd  
-          - text: "Econometrics: Panel Data"
-            href: classes/STATA/econometrics2/index.qmd
-          #- text: "Advanced Panel Data Techniques"
-          #  href: classes/STATA/adv_panel/index.qmd
-          #- text: "Nonparametric Analysis"
-          #  href: classes/R/nonparametric/index.qmd
-          #- text: "Macroeconomics"
-          #  href: classes/R/macro/index.qmd  
-          #- text: "Microeconomics"
-          #  href: classes/R/micro/index.qmd
-          #- text: "Machine Learning"
-          #  href: classes/Python/ml/index.qmd  
-          #- text: "Web Scraping"
-          #  href: classes/Python/scraping/index.qmd  
-      - text: "About Me"
-        href: about.qmd
-      - text: "CV"          
-        href: file/Fehl_Michael_CV.qmd
+    title: "Michael Fehl"
     right:
-      - icon: github
-        href: https://github.com/mtfehl
-      - icon: linkedin
-        href: https://linkedin.com/in/michael-t-fehl
-      - icon: envelope
-        href: "mailto:michaelthomasfehl@gmail.com"
-        
-  
+      - text: "Projects"
+        href: projects.qmd
+      - text: "Class notes"
+        href: classes.qmd
+      - text: "About"
+        href: about.qmd
+      - text: "CV"
+        href: file/Fehl_Michael_CV.pdf
+
   sidebar:
   - id: "classes-sidebar"
     style: "floating"
@@ -144,8 +113,8 @@ website:
                     href: classes/R/finc_ecm/projects/Project01/project01.qmd
                     
           # 3. NOWCASTING & FORECASTING
-          - section: "Nowcasting & Forecasting"
-            contents: 
+          # (hidden until it has notes) - section: "Nowcasting & Forecasting"
+          # contents:
               # - text: "Home"
               #   href: classes/R/nowcasting/index.qmd
               # - section: "Class Notes"
@@ -197,14 +166,14 @@ website:
                   #  href: classes/R/networks/projects/project2/02project.qmd
                   
           # 5. LATENT NETWORKS
-          - section: "Latent Network Modeling"
-            contents:
-              - text: "Home"
-                href: classes/R/latent_networks/index.qmd
-              - section: "Class Notes"
-                contents:
-                  - text: "Intro: Conditional Independence"
-                    href: classes/R/latent_networks/notes/01intro/lecture01.qmd
+          # (hidden until it has notes) - section: "Latent Network Modeling"
+          # contents:
+          # - text: "Home"
+          # href: classes/R/latent_networks/index.qmd
+          # - section: "Class Notes"
+          # contents:
+          # - text: "Intro: Conditional Independence"
+          # href: classes/R/latent_networks/notes/01intro/lecture01.qmd
               #     - text: "Random Graph Models"
               #       href: classes/R/networks/notes/02_RGM/02_random_graph_models_r.qmd
               #     - text: "ML on Network Data"
@@ -292,8 +261,8 @@ website:
                     href: classes/STATA/econometrics2/Problem_Sets/PS05/ps05.qmd
 
           # 7. ADVANCED PANEL DATA METHODS
-          - section: "Advanced Panel Data Methods"
-            contents: 
+          # (hidden until it has notes) - section: "Advanced Panel Data Methods"
+          # contents:
           #     - text: "Home"
           #       href: classes/STATA/Advanced_Panel_Methods/index.qmd
           #     - section: "Class Notes"
@@ -334,8 +303,8 @@ website:
           #           href: classes/STATA/Advanced_Panel_Methods/Projects/Project01/pj01.qmd
           
           # 8. NONPARAMETRIC METHODS AND DISTRIBUTIONAL ANALYSIS
-          - section: "Nonparametric Methods and Distributional Analysis"
-            contents:
+          # (hidden until it has notes) - section: "Nonparametric Methods and Distributional Analysis"
+          # contents:
               #- text: "Home"
               #  href: classes/R/nonparametric/index.qmd
               #- section: "Class Notes"
@@ -362,8 +331,8 @@ website:
                   #  href: classes/R/nonparametric/projects/project2/02project.qmd
           
           # 9. MACROECONOMICS    
-          - section: "Macroeconomics"
-            contents: 
+          # (hidden until it has notes) - section: "Macroeconomics"
+          # contents:
               # - text: "Home"
               #   href: classes/STATA/econometrics2/index.qmd
               # - section: "Class Notes"
@@ -428,8 +397,8 @@ website:
               #       href: classes/STATA/econometrics2/Problem_Sets/PS05/ps05.qmd
               
           # 10. MICROECONOMICS  
-          - section: "Microeconomics"
-            contents: 
+          # (hidden until it has notes) - section: "Microeconomics"
+          # contents:
               # - text: "Home"
               #   href: classes/STATA/econometrics2/index.qmd
               # - section: "Class Notes"
@@ -494,8 +463,8 @@ website:
               #       href: classes/STATA/econometrics2/Problem_Sets/PS05/ps05.qmd
               
           # 11. ML  
-          - section: "Machine Learning"
-            contents: 
+          # (hidden until it has notes) - section: "Machine Learning"
+          # contents:
               # - text: "Home"
               #   href: classes/STATA/econometrics2/index.qmd
               # - section: "Class Notes"
@@ -602,4 +571,6 @@ format:
     toc-depth: 4
     toc-location: right
     smooth-scroll: true
-    linestretch: 1.7
+    theme:
+      dark: [theme/dark.scss, theme/rules.scss]
+      light: [theme/light.scss, theme/rules.scss]

@@ -1,15 +1,18 @@
 ---
-title: "Classes"
+title: "Class notes"
+description: "Lecture notes and problem sets from my MSc in Economics at the Barcelona School of Economics."
+page-layout: article
 sidebar: false
-body-class: classes-page
 bread-crumbs: false
+toc: false
 listing:
+  id: class-list
   contents: links.yml
-  type: default
-page-layout: full
-format:
-  html:
-    theme:
-      dark: [darkly, classes/theme-dark.scss]
-      light: [darkly, classes/theme-light.scss]
+  template: _templates/note-rows.ejs
+  sort: false
+  filter-ui: false
+  sort-ui: false
 ---
+
+::: {#class-list}
+:::

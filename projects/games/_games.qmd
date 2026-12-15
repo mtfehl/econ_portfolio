@@ -14,9 +14,6 @@ format:
     fig-align: center     
     fig-cap-location: bottom 
     fig-responsive: true
-    theme:
-      dark: [darkly, ../../classes/theme-dark.scss]
-      light: [darkly, ../../classes/theme-light.scss]
 ---
 
 Project is ongoing in MATLAB. Will get to posting updates on here periodically (eventually).

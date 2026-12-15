@@ -10,9 +10,6 @@ image: "/images/car_crash_pixel_art.png"
 
 format:
   html:
-    theme:
-      dark: [darkly, ../../classes/theme-dark.scss]
-      light: [darkly, ../../classes/theme-light.scss]
     code-fold: false       
     fig-width: 6
     fig-height: 4

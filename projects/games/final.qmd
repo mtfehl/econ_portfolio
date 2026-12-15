@@ -9,9 +9,6 @@ categories: [MATLAB, Networks, Markets, Game Theory]
 image: "/images/trading_pixel_art.png"
 format:
   html:
-    theme:
-      dark: [darkly, ../../classes/theme-dark.scss]
-      light: [darkly, ../../classes/theme-light.scss]
     toc: true
     toc-depth: 3
     code-fold: true
