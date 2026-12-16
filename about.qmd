@@ -1,54 +1,48 @@
 ---
 title: "Michael Fehl"
+subtitle: "SME and entrepreneurship financing team, OECD"
 image: images/profile_pic.jpg
 toc: false
-format:
-  html:
-    theme: darkly
-    css: styles.css
 about:
-  template: trestles  
+  template: trestles
+  image-width: 14em
+  image-shape: rounded
   links:
     - icon: linkedin
       text: LinkedIn
       href: https://linkedin.com/in/michael-t-fehl
     - icon: github
-      text: Github
+      text: GitHub
       href: https://github.com/mtfehl
     - icon: envelope
       text: Email
       href: mailto:michaelthomasfehl@gmail.com
+    - icon: file-earmark-text
+      text: CV
+      href: cv.qmd
 ---
 
-## About Me
+I'm an intern on the SME and entrepreneurship financing team at the OECD Centre for Entrepreneurship, SMEs, Regions and Cities (CFE). I work on the flagship 2027 Financing SMEs and Entrepreneurs report, and on a new pilot programme that looks at how women-owned micro, small and medium enterprises (WMSMEs) get financing around the world.
 
-**BSc in Economics** from **UNC Chapel Hill**.
+Before the OECD I did an MSc in Economics at the Barcelona School of Economics and a BSc in Economics at UNC Chapel Hill. In Barcelona most of my research was about how a shock in one place reaches people somewhere else. My master's thesis followed Hurricane Ian from Florida to Mexican towns through the money migrants send home. I also worked on macro forecasting with dynamic factor models.
 
-**MSc Economics Candidate @ Barcelona School of Economics**
+Outside work I follow FC Barcelona, hike, lift, and cook a lot of Spanish and Italian food.
 
-Currently, I am pursuing my Master's in Economics at the Barcelona School of Economics. My research interests revolve around game theory, causal inference, public policy, and network analysis. 
+## Recent work
 
-I am passionate about applying econometric methods to real-world datasets to inform policy decisions and drive change. I believe that through data, we can uncover hidden patterns and extract valuable insights that help us better understand the world around us, such that we can strive to generate positive change.
+- **Master's thesis.** How Hurricane Ian cut remittances from Florida to Mexican municipalities, and what ties to Texas and California did to that drop. PPML event studies on Banco de México data.
+- **Kalman filter under misspecification.** We tested the Stock and Watson factor model with heavy tails, skew and a missing factor, in R.
+- **Nowcasting South Korean GDP.** A single-factor model built on ten monthly indicators from KOSIS, K-STAT and the Bank of Korea.
+- **Migration networks.** How the Illinois budget impasse reached Mexican towns through migrant networks.
 
-Beyond core economics, I am also deeply interested in dynamic data visualizations and machine learning methods. I like to spend my free time supporting FC Barcelona, going on hikes, or reading at the beach.
+## Research interests
 
----
+- SME and entrepreneurship finance
+- Causal inference and policy evaluation
+- Migration, networks and spatial data
+- Macro forecasting and nowcasting
 
-### Ongoing Projects
+## Toolkit
 
-* **Thesis:** Analyzing the effects of macro-level shocks on remittance transfers between the USA and Mexico, using Dif-in-Difs methodology in Stata
-* **Project:** Geospatial analysis of migration networks: visualizing spatial migration patterns between Mexico & USA using R and responsiveness to US policy shocks
-* **Project**: Investigating economic shocks propagated through migration networks via a connected origin city using network machine learning
-* **Project:** Aggregating tabular, text, and time series data in Python to manually construct SQL databases for ML models 
-
-### Toolkit
-
-* **Languages:** R, Python, MATLAB, Stata
-* **Tools:** Quarto, SQL, $\LaTeX$, SCSS, Git
-
-### Research Interests
-
-* Causal Inference and Policy Evaluation
-* Networks and Strategic Interaction
-* Machine Learning
-* Game Theory
+- **Languages:** R, Stata, Python, MATLAB
+- **Tools:** SQL, DuckDB, Quarto, LaTeX, Git

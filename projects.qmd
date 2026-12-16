@@ -1,73 +1,25 @@
 ---
-title: "My Portfolio"
+title: "Projects"
+description: "Papers and applied work in econometrics, forecasting, networks and machine learning."
+page-layout: article
+toc: false
 listing:
-  - id: featured-work
-    contents: 
+  - id: all-projects
+    contents:
+      - projects/master_thesis/*.qmd
       - projects/shock_propagation/*.qmd
-      - projects/games/*.qmd
       - projects/kalman_filter/*.qmd
-    include:
-      featured: true
-    type: grid
-    grid-columns: 3
-    sort: "date desc"
-    fields: [image, title, reading-time, description, categories]
-    
-  - id: ongoing-projects
-    contents: 
-      - projects/remittances/*.qmd
-    include:
-      ongoing: true
-    type: grid
-    grid-columns: 3
-    sort: "date desc"
-    categories: true
-    sort-ui: false
-    filter-ui: false
-    fields: [image, title, reading-time, description, categories]
-    
-  - id: completed-projects
-    contents: 
+      - projects/skorea_gdp/*.qmd
+      - projects/qje_replication/*.qmd
       - projects/car_crash/*.qmd
       - projects/games/*.qmd
       - projects/voting/*.qmd
-      - projects/shock_propagation/*.qmd
-      - projects/kalman_filter/*.qmd
-    include:
-      completed: true
-    type: grid
-    grid-columns: 3
+    template: _templates/project-rows.ejs
     sort: "date desc"
-    categories: true
-    sort-ui: false
+    date-format: "YYYY"
     filter-ui: false
-    fields: [image, title, reading-time, description, categories]
-    
-format:
-  html:
-    theme: darkly
-    css: styles.css
+    sort-ui: false
 ---
 
-Welcome to my portfolio! Here you will find my project work across domains such as public policy, econometrics, game theory, networks, and machine learning. You can explore these projects by topic or by tool, including R, MATLAB, Stata, and Python.
-
----
-
-## Featured Work
-
-::: {#featured-work}
-
-:::
-
-## Ongoing Projects
-
-::: {#ongoing-projects}
-
-:::
-
-
-## Completed Projects
-
-::: {#completed-projects}
-
+::: {#all-projects}
 :::

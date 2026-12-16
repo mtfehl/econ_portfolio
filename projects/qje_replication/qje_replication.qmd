@@ -1,0 +1,13 @@
+---
+title: "Replication: Inputs, Incentives, and Complementarities in Education"
+description: "Rerunning the Stata replication package for Mbiti et al. (2019, QJE), a school experiment in Tanzania on grants and teacher incentives."
+date: 2026-04-01
+categories: [Stata]
+format:
+  html:
+    toc: false
+---
+
+Mbiti, Muralidharan, Romero, Schipper, Manda and Rajani (2019) ran a randomised experiment in 350 Tanzanian public schools. Some schools got a per-student grant, some got teacher bonuses paid on student test results, and some got both. Grants alone did little for learning, incentives alone helped a bit, and the combination raised test scores by more than the two effects added together. The paper reads this as evidence that school inputs and teacher incentives are complements.
+
+I worked through the authors' replication package in Stata: the master do-file and one do-file per table and figure, from the balance table and the treatment effects on test scores to the spillover, heterogeneity and Lee bounds checks in the appendix.

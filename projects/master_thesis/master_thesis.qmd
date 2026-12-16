@@ -1,0 +1,37 @@
+---
+title: "Shock Propagation through the Lens of Remittances"
+subtitle: "Who bears the cost? Evidence from US–Mexico migration corridors"
+description: "Master's thesis. How Hurricane Ian in Florida reached Mexican municipalities through the remittances their migrants send home."
+date: 2026-06-05
+categories: [R, Python, Networks]
+featured: true
+format:
+  html:
+    toc: true
+---
+
+Master's thesis, Barcelona School of Economics, June 2026. Written with Anqi Wang Liu, Francesco Zucca, Joan Costa Rodríguez and Xènia Alemany Rovira, and supervised by Joan Monràs and Rodrigo Carril.
+
+[Read the thesis (PDF)](thesis.pdf) · [Code and data on GitHub](https://github.com/francesco-zucca/master-project)
+
+## Question
+
+Mexico received more than US\$67 billion in remittances in 2024, almost all of it from the United States. When migrants in one US state take a hit, do they keep sending the same amount home, or do their families in Mexico absorb part of the loss?
+
+Hurricane Ian, the costliest hurricane in Florida's history, gives a clean test. It struck Florida in September 2022 and did no damage in Mexico, so any change in Mexican remittance inflows has to come through the migrants.
+
+## Data and method
+
+We combine municipality-level remittance inflows from Banco de México with migration networks built from Mexican consular records (the matrícula consular). Each municipality's exposure to Florida is the share of its migrants who live there. A PPML event study then compares municipalities with more and less Florida exposure, before and after the storm.
+
+![Remittance outflows from Florida to Mexico, in millions of US dollars. The dashed line marks Hurricane Ian.](outflows.png){fig-alt="Line chart of quarterly remittances to Mexico from Florida and the average of other states, 2013 to 2024. Florida drops sharply after the 2022 Q3 line, then recovers by mid 2023."}
+
+## Findings
+
+- A one percentage point increase in Florida exposure lowers remittance inflows by 0.16% in the quarter after the storm. The effect fades within a few quarters.
+- Exposure to California, the largest sending state, makes no significant difference.
+- Exposure to Texas makes the loss larger. One reading is that migrants with ties to Texas left Florida after the storm and missed the reconstruction boom that followed.
+
+![PPML event study of Florida exposure on remittance inflows, with 2022 Q3 as the base quarter.](event_study.png){fig-alt="Event-study coefficients by quarter from 2020 Q4 to 2024 Q4. Pre-period estimates are close to zero; 2022 Q4 is negative and significant; later quarters return to zero."}
+
+![Net Florida shock at low and high levels of Texas exposure.](texas.png){fig-alt="Comparison of the estimated Florida shock for municipalities at the 10th and 90th percentiles of Texas exposure."}

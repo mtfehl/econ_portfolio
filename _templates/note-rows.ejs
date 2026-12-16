@@ -1,0 +1,12 @@
+```{=html}
+<ul class="mf-rows two list">
+<% for (const item of items) { %>
+<li <%= metadataAttrs(item) %>>
+  <a class="mf-row" href="<%- item.path %>">
+    <span class="mf-t"><%= item.title %><% if (item.description) { %><span class="mf-d"><%= item.description %></span><% } %></span>
+    <span class="mf-m"><%= item.meta || '' %></span>
+  </a>
+</li>
+<% } %>
+</ul>
+```

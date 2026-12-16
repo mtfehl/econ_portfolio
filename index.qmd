@@ -1,345 +1,119 @@
 ---
-pagetitle: "Michael Fehl - Portfolio"
+pagetitle: "Michael Fehl · Economist"
+description: "Michael Fehl, intern on the SME financing team at the OECD. MSc in Economics from the Barcelona School of Economics."
 page-layout: custom
-section-divs: false
+body-classes: mf-home
 toc: false
-navbar: false
 sidebar: false
-search: false
+listing:
+  - id: home-work
+    contents:
+      - projects/skorea_gdp/*.qmd
+      - projects/qje_replication/*.qmd
+      - projects/car_crash/*.qmd
+      - projects/games/*.qmd
+      - projects/voting/*.qmd
+    template: _templates/project-rows.ejs
+    sort: "date desc"
+    date-format: "YYYY"
+  - id: home-notes
+    contents: links.yml
+    template: _templates/note-rows.ejs
+    sort: false
 ---
+
 ```{=html}
-<div id="splash-screen">
-  
-  <div class="content-wrapper">
-    <img src="./images/computer_pixel2.png" class="laptop-img">
-    
-    <div class="monitor-screen">
-      <div class="terminal-text">SELECT OPTION:</div>
-      
-      <div class="button-grid">
-        <a href="projects.html" class="pixel-btn page-transition">
-          > PROJECTS
-        </a>
-        
-        <a href="classes.html" class="pixel-btn page-transition">
-          > CLASSES
-        </a>
-        
-        <a href="about.html" class="pixel-btn page-transition">
-          > ABOUT
-        </a>
-        
-        <a href="file/Fehl_Michael_CV.pdf" class="pixel-btn" target="_blank">
-          > CV
-        </a>
-      </div>
-      
-    </div>
+<div class="mf-page">
+
+<header class="mf-intro">
+  <h1 class="mf-name">Michael Fehl</h1>
+  <p class="mf-lede">I'm an intern on the SME and entrepreneurship financing team at the OECD Centre for Entrepreneurship, SMEs, Regions and Cities. I work on the OECD's flagship 2027 Financing SMEs and Entrepreneurs report and on a new pilot programme that looks at how women-owned small businesses get financing around the world.</p>
+  <p class="mf-lede mf-soft">Before the OECD I did an MSc in Economics at the Barcelona School of Economics. My research there followed shocks from the US to Mexico through the money migrants send home.</p>
+  <div class="mf-links">
+    <a href="https://github.com/mtfehl">GitHub</a>
+    <a href="https://linkedin.com/in/michael-t-fehl">LinkedIn</a>
+    <a href="mailto:michaelthomasfehl@gmail.com">Email</a>
+    <a href="cv.qmd">CV</a>
   </div>
+</header>
+
+<section class="mf-feat">
+  <div class="mf-ft">
+    <p class="mf-k">Master's thesis, Barcelona School of Economics, 2026</p>
+    <h2>Shock propagation through the lens of remittances</h2>
+    <div class="mf-fig"><b>&minus;32%</b><span>Change in remittances sent from Florida to Mexico between the last quarter of 2022 and the first quarter of 2023.</span></div>
+    <p>Hurricane Ian hit Florida in September 2022. The storm never reached Mexico, but the money that migrants in Florida sent home dropped. We measure how much of that loss landed on their home municipalities, and whether migrants in Texas and California changed what they sent to the same places.</p>
+    <p>Municipalities with more migrants in Florida received less in the quarter after the storm. Strong ties to Texas made the drop larger. Ties to California made no real difference.</p>
+    <p class="mf-with">With Anqi Wang Liu, Francesco Zucca, Joan Costa Rodríguez and Xènia Alemany Rovira.</p>
+    <a class="mf-more" href="projects/master_thesis/master_thesis.qmd">Read the thesis</a>
+  </div>
+  <figure class="mf-viz mf-globe">
+    <canvas id="mf-globe" role="img" aria-label="Spinning globe. Red arcs carry remittances from Florida to six Mexican states. Thinner blue arcs carry remittances from Texas and California to the same states, and dashed lines link Florida to Texas and California."></canvas>
+    <figcaption class="mf-cap">Red: remittances from Florida to the six Mexican states most tied to it. Blue: Texas and California sending to the same states. Dashed: Florida's links to Texas and California. Line width follows the thesis migration matrix. Drag to turn.</figcaption>
+  </figure>
+</section>
+
+<section class="mf-feat flip">
+  <div class="mf-ft">
+    <p class="mf-k">Paper, 2026, with Francesco Zucca</p>
+    <h2>The Kalman filter under misspecification</h2>
+    <div class="mf-fig"><b>0.76</b><span>In-sample R<sup>2</sup> of the Stock and Watson factor for US quarterly GDP growth, 1972 to 2025.</span></div>
+    <p>We took the Stock and Watson business cycle model and broke its assumptions on purpose. With fat-tailed or skewed shocks, the Kalman filter still recovers the factor in large samples. It just needs more data to get there.</p>
+    <p>Leaving out a second factor is a bigger problem. The filter latches onto real activity and ignores prices completely.</p>
+    <a class="mf-more" href="projects/kalman_filter/testing_kalman_filter.qmd">Read the paper</a>
+  </div>
+  <figure class="mf-viz">
+    <p class="mf-kr" id="mf-kr"><span class="a">Actual</span> <span class="f">Fitted</span> <span class="u">quarterly GDP growth, %</span></p>
+    <svg class="mf-kf" id="mf-kf" viewBox="0 0 600 340" role="img" aria-label="Line chart of actual and fitted US quarterly GDP growth from 1972 to 2025. The fitted line tracks the actual one closely, including the 2008 and 2020 falls."></svg>
+    <figcaption class="mf-cap">Redrawn from the paper's in-sample fit. Hover to read a quarter.</figcaption>
+  </figure>
+</section>
+
+<section class="mf-feat">
+  <div class="mf-ft">
+    <p class="mf-k">Paper, March 2026, with Xènia Alemany Rovira</p>
+    <h2>Migration networks as shock transmission</h2>
+    <div class="mf-fig"><b>&minus;$400M</b><span>Remittances leaving Illinois compared with a synthetic control, during the 2015 to 2017 budget impasse.</span></div>
+    <p>Illinois went two years without a state budget. Mexican municipalities with migrants there saw remittance growth fall about 6 points below trend, and new migrants started heading to other states that draw from the same home towns.</p>
+    <a class="mf-more" href="projects/shock_propagation/Migration_Networks_Shock_Transmission.qmd">Read the paper</a>
+  </div>
+  <figure class="mf-viz">
+    <svg class="mf-net" id="mf-net" viewBox="0 0 640 400" role="img" aria-label="Network linking five Mexican sending states to six US states. Links into Illinois are highlighted."></svg>
+    <figcaption class="mf-cap"><i></i>Links into Illinois. A sketch of the network, not estimated weights.</figcaption>
+  </figure>
+</section>
+
+<section class="mf-section">
+  <h2 class="mf-h">More projects</h2>
+```
+
+::: {#home-work}
+:::
+
+```{=html}
+  <a class="mf-all" href="projects.qmd">All projects</a>
+</section>
+
+<section class="mf-section">
+  <h2 class="mf-h">Class notes</h2>
+```
+
+::: {#home-notes}
+:::
+
+```{=html}
+</section>
+
+<section class="mf-section mf-facts">
+  <h2 class="mf-h">About</h2>
+  <div><b>Now</b><span>OECD Centre for Entrepreneurship, SMEs, Regions and Cities. Working on the 2027 Financing SMEs and Entrepreneurs report and a pilot on women entrepreneurs' access to finance.</span></div>
+  <div><b>Education</b><span>MSc Economics, Barcelona School of Economics, 2026. BSc Economics, UNC Chapel Hill, 2023.</span></div>
+  <div><b>Interests</b><span>SME finance, causal inference and policy evaluation, migration networks, macro forecasting.</span></div>
+  <div><b>Toolkit</b><span>R, Stata, Python, MATLAB, SQL, Quarto, LaTeX, Git.</span></div>
+  <a class="mf-all" href="about.qmd">More about me</a>
+</section>
+
 </div>
 
-<!-- Loading Bar -->
-<div class="loader">
-  <div class="bar1"></div>
-  <div class="bar2"></div>
-  <div class="bar3"></div>
-  <div class="bar4"></div>
-  <div class="bar5"></div>
-  <div class="bar6"></div>
-</div>
-
-<style>
-  /* --- BACKGROUND & LAYOUT --- */
-  body {
-    margin: 0; padding: 0; overflow: hidden;
-    background: linear-gradient(180deg, 
-        #6b5b95 0%, #c88ea7 40%, #eeb696 70%, #2d3a46 70%, #243038 100%
-    );
-    height: 100vh;
-    font-family: 'Courier New', monospace;
-    position: relative;
-  }
-  
-  /* Page transition overlays - all four sides */
-  body:before,
-  body:after {
-    content: '';
-    position: fixed;
-    background: #1c2020;
-    z-index: 10000;
-    transition: all 0.6s cubic-bezier(0.7, 0, 0.3, 1);
-  }
-  
-  /* Top and bottom */
-  body:before {
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 0;
-  }
-  
-  body:after {
-    bottom: 0;
-    left: 0;
-    right: 0;
-    height: 0;
-  }
-  
-  body.is-changing:before,
-  body.is-changing:after {
-    height: 50vh;
-  }
-  
-  /* Left and right sides */
-  body {
-    position: relative;
-  }
-  
-  body::before {
-    /* Reusing before for top */
-  }
-  
-  #splash-screen:before,
-  #splash-screen:after {
-    content: '';
-    position: fixed;
-    background: #1c2020;
-    z-index: 10000;
-    width: 0;
-    top: 0;
-    bottom: 0;
-    transition: width 0.6s cubic-bezier(0.7, 0, 0.3, 1);
-  }
-  
-  #splash-screen:before {
-    left: 0;
-  }
-  
-  #splash-screen:after {
-    right: 0;
-  }
-  
-  body.is-changing #splash-screen:before,
-  body.is-changing #splash-screen:after {
-    width: 50vw;
-  }
-  
-  #splash-screen {
-    width: 100vw; height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    animation: fadeIn 0.5s ease-in;
-  }
-  
-  /* Fade in animation on page load */
-  @keyframes fadeIn {
-    from {
-      opacity: 0;
-      transform: scale(0.95);
-    }
-    to {
-      opacity: 1;
-      transform: scale(1);
-    }
-  }
-  
-  .content-wrapper {
-    position: relative;
-    text-align: center;
-    width: 500px;
-    animation: slideUp 1s ease-out 0.3s backwards;
-  }
-  
-  @keyframes slideUp {
-    from {
-      opacity: 0;
-      transform: translateY(50px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-  
-  /* --- THE IMAGE --- */
-  .laptop-img {
-    width: 100%;
-    image-rendering: pixelated; 
-    display: block;
-  }
-  
-  /* --- THE SCREEN OVERLAY --- */
-  .monitor-screen {
-    position: absolute;
-    top: 35%;
-    left: 0;
-    width: 100%;
-    text-align: center;
-    z-index: 10;
-  }
-  
-  /* --- THE TEXT & BUTTONS --- */
-  .terminal-text {
-    color: #50fa7b;
-    font-size: 14px;
-    margin-bottom: 15px;
-    text-shadow: 1px 1px 0 #000;
-    animation: blink 0.5s ease-in 1.2s backwards;
-  }
-  
-  @keyframes blink {
-    0%, 50% {
-      opacity: 0;
-    }
-    100% {
-      opacity: 1;
-    }
-  }
-  
-  /* --- 2x2 BUTTON GRID --- */
-  .button-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    max-width: 280px;
-    margin: 0 auto;
-  }
-  
-  .pixel-btn {
-    padding: 8px 0;
-    
-    background-color: #282a36;
-    color: #50fa7b;
-    border: 2px solid #50fa7b;
-    
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 16px;
-    cursor: pointer;
-    box-shadow: 3px 3px 0px rgba(0,0,0,0.5);
-    transition: all 0.1s;
-    
-    /* Stagger animation for buttons */
-    opacity: 0;
-    animation: fadeInButton 0.5s ease-out forwards;
-  }
-  
-  .pixel-btn:nth-child(1) { animation-delay: 1.4s; }
-  .pixel-btn:nth-child(2) { animation-delay: 1.6s; }
-  .pixel-btn:nth-child(3) { animation-delay: 1.8s; }
-  .pixel-btn:nth-child(4) { animation-delay: 2s; }
-  
-  @keyframes fadeInButton {
-    from {
-      opacity: 0;
-      transform: translateX(-20px);
-    }
-    to {
-      opacity: 1;
-      transform: translateX(0);
-    }
-  }
-  
-  /* Hover Effect */
-  .pixel-btn:hover {
-    background-color: #50fa7b;
-    color: #282a36;
-    transform: translateY(2px);
-    box-shadow: 1px 1px 0px rgba(0,0,0,0.5);
-  }
-  
-  /* --- LOADING BAR ANIMATION --- */
-  @keyframes delay {
-    0%, 40%, 100% { 
-      transform: scaleY(0.05);
-      -webkit-transform: scaleY(0.05);
-    }
-    20% { 
-      transform: scaleY(1.0);
-      -webkit-transform: scaleY(1.0);
-    }
-  }
-  
-  .loader {
-    margin: 0 auto;
-    width: 60px;
-    height: 50px;
-    text-align: center;
-    font-size: 10px;
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translateY(-50%) translateX(-50%);
-    z-index: 10001;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.3s ease;
-  }
-  
-  .loader.is-visible {
-    opacity: 1;
-  }
-  
-  .loader > div {
-    height: 100%;
-    width: 8px;
-    display: inline-block;
-    float: left;
-    margin-left: 2px;
-    animation: delay 0.8s infinite ease-in-out;
-  }
-  
-  .loader .bar1 {
-    background-color: #754fa0;
-  }
-  .loader .bar2 {
-    background-color: #09b7bf;
-    animation-delay: -0.7s;
-  }
-  .loader .bar3 {
-    background-color: #90d36b;
-    animation-delay: -0.6s;
-  }
-  .loader .bar4 {
-    background-color: #f2d40d;
-    animation-delay: -0.5s;
-  }
-  .loader .bar5 {
-    background-color: #fcb12b;
-    animation-delay: -0.4s;
-  }
-  .loader .bar6 {
-    background-color: #ed1b72;
-    animation-delay: -0.3s;
-  }
-</style>
-
-<script>
-  document.addEventListener('DOMContentLoaded', function() {
-    const transitionLinks = document.querySelectorAll('.page-transition');
-    const loader = document.querySelector('.loader');
-    const body = document.body;
-    
-    transitionLinks.forEach(link => {
-      link.addEventListener('click', function(e) {
-        e.preventDefault();
-        const href = this.getAttribute('href');
-        
-        // Trigger body transition (top/bottom bars)
-        body.classList.add('is-changing');
-        
-        // Show loading bar
-        setTimeout(() => {
-          loader.classList.add('is-visible');
-        }, 200);
-        
-        // Navigate after animation completes
-        setTimeout(() => {
-          window.location.href = href;
-        }, 800);
-      });
-    });
-  });
-</script>
+<script src="js/home.js"></script>
 ```

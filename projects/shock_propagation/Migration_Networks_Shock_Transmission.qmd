@@ -1,6 +1,6 @@
 ---
 title: "Migration Networks as a Shock Transmission Infrastructure"
-description: ""
+description: "How a fiscal shock in one US state reaches Mexican towns through migrant networks, using the Illinois budget impasse. With Xènia Alemany Rovira."
 date: 2026-03-01
 image: /images/shock_propagation.png
 categories: [Networks, R, Machine Learning]

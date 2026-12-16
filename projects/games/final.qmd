@@ -1,17 +1,14 @@
 ---
 title: "Steady States: Finding Balance in a Risky World"
-description: "A general equilibrium model of two-agent, two-good trade"
+description: "A general equilibrium model of two-agent, two-good trade under uncertainty, in MATLAB."
 author: Michael Fehl
-date: today
+date: 2026-02-01
 featured: true
 completed: true
 categories: [MATLAB, Networks, Markets, Game Theory]
 image: "/images/trading_pixel_art.png"
 format:
   html:
-    theme:
-      dark: [darkly, ../../classes/theme-dark.scss]
-      light: [darkly, ../../classes/theme-light.scss]
     toc: true
     toc-depth: 3
     code-fold: true

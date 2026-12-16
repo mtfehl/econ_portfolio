@@ -3,7 +3,6 @@ title: "CV"
 toc: false
 format:
   html:
-    css: cv.css
     page-layout: article
     title-block-style: none
 ---
@@ -43,6 +42,29 @@ Degree awarded by Universitat Pompeu Fabra and Universitat Autònoma de Barcelon
 :::
 
 ## Professional Experience
+
+::: {.entry}
+::: {.entry-row}
+[**OECD, Centre for Entrepreneurship, SMEs, Regions and Cities**]{.entry-left} [Paris, France]{.entry-right}
+:::
+::: {.entry-row}
+[*Intern, SME and Entrepreneurship Financing Team*]{.entry-left} [Present]{.entry-right}
+:::
+- Working on the flagship 2027 Financing SMEs and Entrepreneurs report.
+- Working on a new pilot programme on how women-owned micro, small and medium enterprises (WMSMEs) access financing around the world.
+:::
+
+::: {.entry}
+::: {.entry-row}
+[**Shock Propagation through the Lens of Remittances**]{.entry-left} [Barcelona School of Economics]{.entry-right}
+:::
+::: {.entry-row}
+[*Master's Thesis | R, Python, SQL*]{.entry-left} [02/2026 -- 06/2026]{.entry-right}
+:::
+- Built a SQL pipeline in DuckDB that consolidates 700+ Excel tables of Mexican municipal migration flows across 50 US states and 14 years.
+- Built weighted allocation matrices to impute bilateral remittance flows for 2,500+ municipalities.
+- Estimated how Hurricane Ian in Florida passed to remittance inflows in Mexican municipalities with PPML event studies, and how co-exposure to Texas and California changed the effect.
+:::
 
 ::: {.entry}
 ::: {.entry-row}

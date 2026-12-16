@@ -1,0 +1,190 @@
+/*-- scss:defaults --*/
+$font-family-sans-serif: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+$font-family-monospace: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+$headings-font-family: "Gloock", Georgia, serif;
+$headings-font-weight: 400;
+$font-size-root: 17px;
+$line-height-base: 1.65;
+$border-radius: 6px;
+$border-radius-lg: 8px;
+$border-radius-sm: 4px;
+
+/*-- scss:rules --*/
+// Tokens the hand-written homepage markup uses.
+:root {
+  --mf-bg: #{$mf-bg};
+  --mf-surface: #{$mf-surface};
+  --mf-ink: #{$mf-ink};
+  --mf-soft: #{$mf-soft};
+  --mf-rule: #{$mf-rule};
+  --mf-red: #{$mf-red};
+  --mf-blue: #{$mf-blue};
+}
+
+body { -webkit-font-smoothing: antialiased; }
+
+// Headings: the display serif for page titles and section heads, the sans for anything smaller.
+h1, .title, h2 { font-family: $headings-font-family; font-weight: 400; letter-spacing: -0.01em; color: $mf-ink; }
+h3, h4, h5, h6 { font-family: $font-family-sans-serif; font-weight: 600; color: $mf-ink; }
+h1.title { font-size: clamp(2.2rem, 4.5vw, 3.2rem); line-height: 1.08; }
+h2 { border-bottom: 0 !important; padding-bottom: 0; margin-top: 2.4rem; }
+.quarto-title-meta-heading, .quarto-title .subtitle, .description { color: $mf-soft; }
+
+a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { color: $mf-red; }
+:focus-visible { outline: 2px solid $mf-red; outline-offset: 3px; border-radius: 2px; }
+::selection { background: rgba($mf-blue, .3); }
+
+// Navbar: quiet text links on the page colour, separated by a hairline.
+.navbar {
+  border-bottom: 1px solid $mf-rule;
+  padding-top: .55rem; padding-bottom: .55rem;
+  .navbar-brand, .navbar-title { font-family: $headings-font-family; font-size: 1.35rem; color: $mf-ink !important; }
+  .nav-link { font-size: .95rem; }
+  .nav-link.active { color: $mf-ink !important; }
+}
+.quarto-color-scheme-toggle .bi::before { opacity: .85; }
+
+// Sidebar and table of contents.
+#quarto-sidebar, .sidebar { border-right: 0; }
+.sidebar-item a, .sidebar-section .sidebar-item-text { font-size: .93rem; }
+.sidebar nav[role="doc-toc"] ul > li > a.active, .sidebar-item .active { color: $mf-red !important; font-weight: 500; }
+#TOC .nav-link.active, #TOC a.active { color: $mf-red !important; border-left-color: $mf-red !important; }
+
+// Code.
+pre, code, .sourceCode { font-size: .86em; }
+div.sourceCode { border: 1px solid $mf-rule; border-radius: $border-radius; }
+.cell-output pre, .cell-output-stdout pre { background: transparent; }
+
+// Tables inside notes.
+table { font-size: .93rem; }
+.table > :not(caption) > * > * { border-bottom-color: $mf-rule; }
+
+// Listings (project and note grids that the class sites still use).
+.quarto-grid-item.card {
+  background: $mf-surface; border: 1px solid $mf-rule; border-radius: $border-radius-lg;
+  transition: transform .15s ease, border-color .15s ease;
+  &:hover { transform: translateY(-2px); border-color: $mf-soft; }
+  .card-title { font-family: $font-family-sans-serif; font-weight: 600; color: $mf-ink; }
+  .card-text { color: $mf-soft; }
+}
+.quarto-listing-category .category { border-color: $mf-rule; }
+
+// Footer.
+.nav-footer { border-top: 1px solid $mf-rule; font-size: .9rem; color: $mf-soft; }
+
+// Callouts keep their colours, on the page surface.
+.callout { background: $mf-surface; border-color: $mf-rule; }
+
+// ------------------------------------------------------------------
+// Shared row lists (homepage, projects, class notes)
+// ------------------------------------------------------------------
+.mf-rows { list-style: none; margin: 0; padding: 0; }
+.mf-rows li { border-top: 1px solid $mf-rule; margin: 0; }
+.mf-rows li:last-child { border-bottom: 1px solid $mf-rule; }
+.mf-row {
+  display: grid; grid-template-columns: 5.2em minmax(0, 1fr) auto; gap: 0 1rem;
+  padding: .9rem 0; text-decoration: none; color: $mf-ink; align-items: baseline;
+  &:hover { color: $mf-ink; .mf-t { color: $mf-red; } }
+  .mf-y, .mf-m { color: $mf-soft; font-size: .85rem; }
+  .mf-m { text-align: right; }
+  .mf-t { font-weight: 600; transition: color .15s; }
+  .mf-d { display: block; color: $mf-soft; font-size: .92rem; font-weight: 400; margin-top: .15rem; }
+}
+.mf-rows.two .mf-row { grid-template-columns: minmax(0, 1fr) auto; }
+@media (max-width: 575px) {
+  .mf-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .mf-row .mf-y { grid-column: 1 / -1; }
+}
+
+// Section heading used on the hand-built pages.
+.mf-h { font-family: $headings-font-family; font-size: 1.5rem; margin: 0 0 1rem; }
+
+// ------------------------------------------------------------------
+// Homepage
+// ------------------------------------------------------------------
+.mf-home .navbar-brand, .mf-home .navbar-title { visibility: hidden; }
+.mf-page { max-width: 1240px; margin: 0 auto; padding: 0 1.5rem 4rem; }
+.mf-intro { padding: 4rem 0 3rem; max-width: 44rem; }
+.mf-name { font-family: $headings-font-family; font-size: clamp(2.8rem, 5.4vw, 4.2rem); line-height: 1.02; margin: 0 0 1.2rem; }
+.mf-lede { font-size: 1.15rem; margin: 0 0 1rem; }
+.mf-lede.mf-soft { color: $mf-soft; font-size: 1.05rem; }
+.mf-links { display: flex; gap: 1.1rem; flex-wrap: wrap; font-size: .95rem;
+  a { color: $mf-soft; } a:hover { color: $mf-red; } }
+
+// Feature rows: text and a figure side by side, alternating.
+.mf-feat {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); column-gap: 4rem; align-items: center;
+  border-top: 1px solid $mf-ink; padding: 2.2rem 0 3.6rem;
+}
+.mf-feat.flip { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
+.mf-feat.flip .mf-ft { order: 2; }
+.mf-ft {
+  .mf-k { font-size: .88rem; color: $mf-soft; margin: 0 0 .5rem; }
+  h2 { font-size: 1.9rem; line-height: 1.12; margin: 0 0 1rem; }
+  .mf-fig { display: flex; align-items: baseline; gap: .9rem; flex-wrap: wrap; margin: 0 0 1rem; }
+  .mf-fig b { font-family: $headings-font-family; font-weight: 400; font-size: 3.4rem; line-height: 1; color: $mf-red; }
+  .mf-fig span { color: $mf-soft; max-width: 24em; font-size: .95rem; }
+  p { margin: 0 0 1rem; max-width: 36em; }
+  .mf-with { color: $mf-soft; font-size: .92rem; }
+  .mf-more { font-weight: 600; color: $mf-ink; }
+  .mf-more:hover { color: $mf-red; }
+}
+.mf-viz { margin: 0; display: flex; flex-direction: column; align-items: center; gap: .6rem; min-width: 0; }
+
+// Globe
+.mf-globe canvas { width: min(100%, 540px); aspect-ratio: 1; display: block; cursor: grab; touch-action: pan-y; }
+.mf-globe canvas:active { cursor: grabbing; }
+.mf-globe figcaption { width: min(100%, 540px); display: flex; flex-direction: column; align-items: center; gap: .55rem; }
+// Kalman chart
+svg.mf-kf { width: 100%; max-width: 620px; height: auto; display: block; overflow: visible; touch-action: pan-y;
+  .g { stroke: $mf-rule; stroke-width: 1; }
+  .g.z { stroke: $mf-soft; stroke-opacity: .5; }
+  .ax { font: 12px $font-family-sans-serif; fill: $mf-soft; }
+  .note { font: 12px $font-family-sans-serif; fill: $mf-soft; }
+  .la { fill: none; stroke: $mf-blue; stroke-width: 1.6; stroke-linejoin: round; }
+  .lf { fill: none; stroke: $mf-red; stroke-width: 1.6; stroke-linejoin: round; }
+  .hx { stroke: $mf-soft; stroke-width: 1; stroke-dasharray: 3 3; }
+  .ha { fill: $mf-blue; } .hf { fill: $mf-red; }
+}
+.mf-kr { margin: 0; align-self: stretch; max-width: 620px; font-size: .88rem; color: $mf-soft; min-height: 1.5em; font-variant-numeric: tabular-nums;
+  display: flex; gap: 1rem; flex-wrap: wrap;
+  b { color: $mf-ink; font-weight: 600; }
+  .a::before, .f::before { content: ""; display: inline-block; width: 14px; height: 2px; vertical-align: middle; margin-right: 6px; }
+  .a::before { background: $mf-blue; } .f::before { background: $mf-red; }
+  .u { margin-left: auto; }
+}
+
+// Network chart
+svg.mf-net { width: 100%; max-width: 600px; height: auto; overflow: visible; display: block; }
+svg.mf-net text { font: 15px $font-family-sans-serif; fill: $mf-soft; }
+svg.mf-net .il { fill: $mf-red; font-weight: 600; }
+svg.mf-net .hd { font-size: 13px; }
+.mf-cap { font-size: .82rem; color: $mf-soft; text-align: center; max-width: 34em; margin: 0; }
+.mf-cap i { display: inline-block; width: 18px; height: 2px; background: $mf-red; vertical-align: middle; margin-right: 6px; }
+
+.mf-section { margin: 1rem 0 3.2rem; max-width: 52rem; }
+.mf-section .mf-all { display: inline-block; margin-top: .9rem; font-size: .95rem; color: $mf-ink; }
+.mf-facts div { display: grid; grid-template-columns: 10.5em minmax(0, 1fr); gap: 1rem; border-top: 1px solid $mf-rule; padding: .85rem 0; }
+.mf-facts b { font-weight: 600; }
+.mf-facts span { color: $mf-soft; }
+
+// CV page
+h1.cv-name { font-size: 2.6rem; margin-bottom: .4rem; }
+.cv-contact { color: $mf-soft; font-size: .92rem; margin-bottom: 1.5rem; }
+.entry { margin-bottom: 1.3rem; }
+.entry-row p { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin: 0 0 .2rem; }
+.entry-right { color: $mf-soft; font-size: .9rem; }
+.entry ul { color: $mf-soft; margin-top: .4rem; }
+
+@media (max-width: 991px) {
+  .mf-intro { padding: 2.5rem 0 2rem; }
+  .mf-feat, .mf-feat.flip { grid-template-columns: minmax(0, 1fr); row-gap: 1.6rem; padding-bottom: 3rem; }
+  .mf-feat.flip .mf-ft { order: 0; }
+  .mf-facts div { grid-template-columns: minmax(0, 1fr); gap: .1rem; }
+  .mf-kr .u { margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+// Keep the navbar and footer on the same measure as the page.
+.navbar > .container-fluid, .nav-footer { max-width: 1240px; margin-inline: auto; padding-inline: 1.5rem; }

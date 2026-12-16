@@ -1,0 +1,37 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+
+$mf-bg: #FFFFFF;
+$mf-surface: #F5F6F8;
+$mf-ink: #14171B;
+$mf-soft: #596069;
+$mf-rule: #E2E4E8;
+$mf-red: #A50044;
+$mf-blue: #1F5FBF;
+
+$body-bg: $mf-bg;
+$body-color: $mf-ink;
+$link-color: $mf-blue;
+$primary: $mf-blue;
+$border-color: $mf-rule;
+$code-color: #A50044;
+$code-block-bg: $mf-surface;
+$code-block-border-color: $mf-rule;
+$navbar-bg: $mf-bg;
+$navbar-fg: $mf-soft;
+$navbar-hl: $mf-ink;
+$sidebar-bg: $mf-bg;
+$sidebar-fg: $mf-soft;
+$sidebar-hl: $mf-ink;
+$footer-bg: $mf-bg;
+$footer-fg: $mf-soft;
+$toc-color: $mf-soft;
+$text-muted: $mf-soft;
+$table-color: $mf-ink;
+$input-bg: $mf-surface;
+$input-color: $mf-ink;
+$input-border-color: $mf-rule;
+$dropdown-bg: $mf-surface;
+$dropdown-link-color: $mf-ink;
+$dropdown-link-hover-bg: $mf-rule;
+$dropdown-link-hover-color: $mf-ink;
