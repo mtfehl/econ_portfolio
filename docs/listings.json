@@ -1,64 +1,15 @@
 [
   {
-    "listing": "/index.html",
+    "listing": "/projects.html",
     "items": [
-      "/projects/games/final.html",
+      "/projects/master_thesis/master_thesis.html",
+      "/projects/skorea_gdp/skorea_gdp.html",
       "/projects/kalman_filter/testing_kalman_filter.html",
-      "/projects/remittances/remittances.html",
+      "/projects/qje_replication/qje_replication.html",
+      "/projects/shock_propagation/Migration_Networks_Shock_Transmission.html",
+      "/projects/games/final.html",
       "/projects/car_crash/car_crash_final.html",
-      "/projects/voting/voting_paper.pdf",
-      "/classes/STATA/econometrics2/index.html",
-      "/classes/R/finc_ecm/index.html",
-      "/classes/R/networks/index.html",
-      "/classes/R/geospatial/index.html"
-    ]
-  },
-  {
-    "listing": "/classes.html",
-    "items": [
-      "/classes/STATA/econometrics2/index.html",
-      "/classes/R/finc_ecm/index.html",
-      "/classes/R/networks/index.html",
-      "/classes/R/geospatial/index.html"
-    ]
-  },
-  {
-    "listing": "/classes/R/finc_ecm/index.html",
-    "items": [
-      "/classes/R/finc_ecm/notes/02/models.html",
-      "/classes/R/finc_ecm/notes/01/intro.html",
-      "/classes/R/finc_ecm/problem_sets/HW_3_ARCH_GARCH/ARCH_GARCH.html",
-      "/classes/R/finc_ecm/problem_sets/HW_2_Forecasting/hw02.html",
-      "/classes/R/finc_ecm/problem_sets/HW_1_Transformations/01ps_final.html",
-      "/classes/R/finc_ecm/projects/Project01/project01.html"
-    ]
-  },
-  {
-    "listing": "/classes/R/geospatial/index.html",
-    "items": [
-      "/classes/R/geospatial/notes/01/01.html",
-      "/classes/R/geospatial/notes/02/02.html",
-      "/classes/R/geospatial/notes/03/03.html",
-      "/classes/R/geospatial/notes/04/raster_intro.html",
-      "/classes/R/geospatial/notes/05/raster_vector_ops.html",
-      "/classes/R/geospatial/notes/07/spatial_modeling.html",
-      "/classes/R/geospatial/notes/06/leaflet07.html",
-      "/classes/R/geospatial/problem_sets/03ps/ps03.html",
-      "/classes/R/geospatial/problem_sets/02ps/02ps_final.html",
-      "/classes/R/geospatial/problem_sets/01ps/01ps.html",
-      "/classes/R/geospatial/projects/project01/project01.html"
-    ]
-  },
-  {
-    "listing": "/classes/R/networks/index.html",
-    "items": [
-      "/classes/R/networks/notes/01_INTRO/01.html",
-      "/classes/R/networks/notes/02_RGM/02_random_graph_models_r.html",
-      "/classes/R/networks/notes/03_ML/03_ml_network_data_r.html",
-      "/classes/R/networks/problem_sets/ps03/PS3_networks.html",
-      "/classes/R/networks/problem_sets/ps02/ps02.html",
-      "/classes/R/networks/problem_sets/ps01/problem_set.html",
-      "/classes/R/networks/projects/project1/01project.html"
+      "/projects/voting/voting_paper.pdf"
     ]
   },
   {
@@ -91,14 +42,65 @@
     ]
   },
   {
-    "listing": "/projects.html",
+    "listing": "/classes/R/networks/index.html",
     "items": [
+      "/classes/R/networks/notes/01_INTRO/01.html",
+      "/classes/R/networks/notes/02_RGM/02_random_graph_models_r.html",
+      "/classes/R/networks/notes/03_ML/03_ml_network_data_r.html",
+      "/classes/R/networks/problem_sets/ps03/PS3_networks.html",
+      "/classes/R/networks/problem_sets/ps02/ps02.html",
+      "/classes/R/networks/problem_sets/ps01/problem_set.html",
+      "/classes/R/networks/projects/project1/01project.html"
+    ]
+  },
+  {
+    "listing": "/classes/R/geospatial/index.html",
+    "items": [
+      "/classes/R/geospatial/notes/01/01.html",
+      "/classes/R/geospatial/notes/02/02.html",
+      "/classes/R/geospatial/notes/03/03.html",
+      "/classes/R/geospatial/notes/04/raster_intro.html",
+      "/classes/R/geospatial/notes/05/raster_vector_ops.html",
+      "/classes/R/geospatial/notes/07/spatial_modeling.html",
+      "/classes/R/geospatial/notes/06/leaflet07.html",
+      "/classes/R/geospatial/problem_sets/03ps/ps03.html",
+      "/classes/R/geospatial/problem_sets/02ps/02ps_final.html",
+      "/classes/R/geospatial/problem_sets/01ps/01ps.html",
+      "/classes/R/geospatial/projects/project01/project01.html"
+    ]
+  },
+  {
+    "listing": "/classes/R/finc_ecm/index.html",
+    "items": [
+      "/classes/R/finc_ecm/notes/02/models.html",
+      "/classes/R/finc_ecm/notes/01/intro.html",
+      "/classes/R/finc_ecm/problem_sets/HW_3_ARCH_GARCH/ARCH_GARCH.html",
+      "/classes/R/finc_ecm/problem_sets/HW_2_Forecasting/hw02.html",
+      "/classes/R/finc_ecm/problem_sets/HW_1_Transformations/01ps_final.html",
+      "/classes/R/finc_ecm/projects/Project01/project01.html"
+    ]
+  },
+  {
+    "listing": "/classes.html",
+    "items": [
+      "/classes/STATA/econometrics2/index.html",
+      "/classes/R/finc_ecm/index.html",
+      "/classes/R/networks/index.html",
+      "/classes/R/geospatial/index.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/projects/skorea_gdp/skorea_gdp.html",
+      "/projects/qje_replication/qje_replication.html",
       "/projects/games/final.html",
-      "/projects/kalman_filter/testing_kalman_filter.html",
-      "/projects/shock_propagation/Migration_Networks_Shock_Transmission.html",
-      "/projects/remittances/remittances.html",
       "/projects/car_crash/car_crash_final.html",
-      "/projects/voting/voting_paper.pdf"
+      "/projects/voting/voting_paper.pdf",
+      "/classes/STATA/econometrics2/index.html",
+      "/classes/R/finc_ecm/index.html",
+      "/classes/R/networks/index.html",
+      "/classes/R/geospatial/index.html"
     ]
   }
 ]

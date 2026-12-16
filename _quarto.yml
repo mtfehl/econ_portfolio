@@ -4,6 +4,7 @@ project:
   execute-dir: file
   resources:
     - images/
+    - js/
     - classes/R/*/images/
     - classes/STATA/*/images/
     #- classes/Python/*/images/
@@ -20,7 +21,7 @@ website:
   back-to-top-navigation: true
   
   page-footer:
-    left: "Michael Fehl · Barcelona"
+    left: "Michael Fehl"
     right:
       - icon: github
         href: https://github.com/mtfehl
@@ -42,7 +43,7 @@ website:
       - text: "About"
         href: about.qmd
       - text: "CV"
-        href: file/Fehl_Michael_CV.pdf
+        href: cv.qmd
 
   sidebar:
   - id: "classes-sidebar"

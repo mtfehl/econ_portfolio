@@ -1,6 +1,6 @@
 ---
 pagetitle: "Michael Fehl · Economist"
-description: "Michael Fehl, MSc Economics candidate at the Barcelona School of Economics, working on causal inference, networks and policy."
+description: "Michael Fehl, economist. Intern in SME financing at the OECD, MSc in Economics from the Barcelona School of Economics."
 page-layout: custom
 body-classes: mf-home
 toc: false
@@ -8,8 +8,8 @@ sidebar: false
 listing:
   - id: home-work
     contents:
-      - projects/kalman_filter/*.qmd
-      - projects/remittances/*.qmd
+      - projects/skorea_gdp/*.qmd
+      - projects/qje_replication/*.qmd
       - projects/car_crash/*.qmd
       - projects/games/*.qmd
       - projects/voting/*.qmd
@@ -25,97 +25,98 @@ listing:
 ```{=html}
 <div class="mf-page">
 
-<div class="mf-intro">
+<header class="mf-intro">
   <h1 class="mf-name">Michael Fehl</h1>
-  <p class="mf-lede">Economist at the Barcelona School of Economics. I study how a shock in one place travels through networks of people and money to somewhere else.</p>
+  <p class="mf-lede">Intern in the SME financing team at the OECD Centre for Entrepreneurship, SMEs, Regions and Cities. MSc in Economics from the Barcelona School of Economics. My research follows economic shocks across borders, through migrant networks and the money they send home.</p>
   <div class="mf-links">
     <a href="https://github.com/mtfehl">GitHub</a>
     <a href="https://linkedin.com/in/michael-t-fehl">LinkedIn</a>
     <a href="mailto:michaelthomasfehl@gmail.com">Email</a>
-    <a href="file/Fehl_Michael_CV.pdf">CV (PDF)</a>
+    <a href="file/Fehl_Michael_CV.qmd">CV</a>
   </div>
-</div>
+</header>
 
-<div class="mf-aside" role="complementary" aria-label="Network of migration routes">
-  <svg class="mf-net" id="mf-net" viewBox="0 0 640 400" role="img" aria-label="Network linking five Mexican sending states to six US states. Links into Illinois are highlighted."></svg>
-  <p class="mf-cap"><i></i>Routes through Illinois, the shock origin in the paper. Blue lines are other routes. Illustrative, not the paper's data.</p>
-</div>
+<section class="mf-feat">
+  <div class="mf-ft">
+    <p class="mf-k">Master's thesis · June 2026 · Barcelona School of Economics</p>
+    <h2>Shock propagation through the lens of remittances</h2>
+    <div class="mf-fig"><b>&minus;32%</b><span>Remittances from Florida to Mexico, 2022 Q4 to 2023 Q1, in the months after Hurricane Ian.</span></div>
+    <p>Hurricane Ian hit Florida in September 2022 and left Mexico untouched. We use it to test whether a shock to migrants in one US state reaches the towns they come from. A one point rise in a municipality's exposure to Florida lowers its remittance inflows by 0.16% in the quarter after the storm. Towns that also send many migrants to Texas lose more; ties to California make no difference.</p>
+    <p class="mf-with">With Anqi Wang Liu, Francesco Zucca, Joan Costa Rodríguez and Xènia Alemany Rovira.</p>
+    <a class="mf-more" href="projects/master_thesis/master_thesis.qmd">Read the thesis</a>
+  </div>
+  <figure class="mf-viz mf-globe">
+    <canvas id="mf-globe" role="img" aria-label="Globe of the United States and Mexico. Arcs run from eight US states to their main Mexican sending states, with width set by each quarter's remittances. Florida's arcs are red and thin out after Hurricane Ian crosses Florida in late September 2022."></canvas>
+    <figcaption>
+      <p class="mf-read"><span id="mf-gq">2022 Q1</span> · Florida to Mexico <b id="mf-gv">$455M</b></p>
+      <div class="mf-ticks" id="mf-gt" aria-label="Pick a quarter">
+        <button type="button">22 Q1</button><button type="button">Q2</button><button type="button">Q3</button><button type="button">Q4</button><button type="button">23 Q1</button><button type="button">Q2</button><button type="button">Q3</button><button type="button">Q4</button>
+      </div>
+      <p class="mf-cap">Arc width is each state's quarterly remittances to Mexico (Banco de México), split across Mexican states with the thesis migration matrix. Drag to turn the globe; pick a quarter to hold it.</p>
+    </figcaption>
+  </figure>
+</section>
 
-<div class="mf-rest">
-  <div class="mf-feature">
-    <p class="mf-k">Latest paper · March 2026 · with Xènia Alemany Rovira</p>
-    <h2>Migration networks as a shock transmission infrastructure</h2>
-    <div class="mf-fig"><b>−$400M</b><span>in Illinois remittance outflows against a synthetic control, after the 2015 to 2017 state budget impasse.</span></div>
-    <p>Mexican municipalities that routed migrants through Illinois saw remittance growth about 6 points below trend, and new migration shifted toward states that share sending towns with Illinois. The chart shows those routes.</p>
+<section class="mf-feat flip">
+  <div class="mf-ft">
+    <p class="mf-k">Paper · 2026 · with Francesco Zucca</p>
+    <h2>The Kalman filter under misspecification</h2>
+    <div class="mf-fig"><b>0.76</b><span>In-sample R<sup>2</sup> of the Stock and Watson factor for US quarterly GDP growth, 1972 to 2025.</span></div>
+    <p>We fit the Stock and Watson business cycle model, then simulate economies where its assumptions fail. With heavy-tailed or skewed shocks the filter still finds the factor in large samples, only more slowly. Leaving out a second factor does more damage: the filter locks onto real activity and drops the price information.</p>
+    <a class="mf-more" href="projects/kalman_filter/testing_kalman_filter.qmd">Read the paper</a>
+  </div>
+  <figure class="mf-viz">
+    <p class="mf-kr" id="mf-kr"><span class="a">Actual</span> <span class="f">Fitted</span> <span class="u">quarterly GDP growth, %</span></p>
+    <svg class="mf-kf" id="mf-kf" viewBox="0 0 600 340" role="img" aria-label="Line chart of actual and fitted US quarterly GDP growth from 1972 to 2025. The fitted line tracks the actual one closely, including the 2008 and 2020 falls."></svg>
+    <figcaption class="mf-cap">Redrawn from the paper's in-sample fit. Hover for a quarter.</figcaption>
+  </figure>
+</section>
+
+<section class="mf-feat">
+  <div class="mf-ft">
+    <p class="mf-k">Paper · March 2026 · with Xènia Alemany Rovira</p>
+    <h2>Migration networks as shock transmission</h2>
+    <div class="mf-fig"><b>&minus;$400M</b><span>Illinois remittance outflows against a synthetic control, after the 2015 to 2017 state budget impasse.</span></div>
+    <p>Mexican municipalities that sent migrants to Illinois saw remittance growth about 6 points below trend. New migration moved toward other states that share sending towns with Illinois.</p>
     <a class="mf-more" href="projects/shock_propagation/Migration_Networks_Shock_Transmission.qmd">Read the paper</a>
   </div>
+  <figure class="mf-viz">
+    <svg class="mf-net" id="mf-net" viewBox="0 0 640 400" role="img" aria-label="Network linking five Mexican sending states to six US states. Links into Illinois are highlighted."></svg>
+    <figcaption class="mf-cap"><i></i>Links into Illinois. A sketch of the network, not estimated weights.</figcaption>
+  </figure>
+</section>
 
-  <section class="mf-section">
-    <h2 class="mf-h">Selected work</h2>
+<section class="mf-section">
+  <h2 class="mf-h">More projects</h2>
 ```
 
 ::: {#home-work}
 :::
 
 ```{=html}
-    <a class="mf-all" href="projects.qmd">All projects</a>
-  </section>
+  <a class="mf-all" href="projects.qmd">All projects</a>
+</section>
 
-  <section class="mf-section">
-    <h2 class="mf-h">Class notes</h2>
+<section class="mf-section">
+  <h2 class="mf-h">Class notes</h2>
 ```
 
 ::: {#home-notes}
 :::
 
 ```{=html}
-  </section>
+</section>
 
-  <section class="mf-section mf-facts">
-    <h2 class="mf-h">About</h2>
-    <div><b>Education</b><span>MSc Economics, Barcelona School of Economics (in progress). BSc Economics, UNC Chapel Hill.</span></div>
-    <div><b>Research interests</b><span>Causal inference and policy evaluation, networks and strategic interaction, machine learning, game theory.</span></div>
-    <div><b>Toolkit</b><span>R, Stata, Python, MATLAB, SQL, Quarto, LaTeX, Git.</span></div>
-    <a class="mf-all" href="about.qmd">More about me</a>
-  </section>
+<section class="mf-section mf-facts">
+  <h2 class="mf-h">About</h2>
+  <div><b>Now</b><span>Intern, SME financing team, OECD Centre for Entrepreneurship, SMEs, Regions and Cities.</span></div>
+  <div><b>Education</b><span>MSc Economics, Barcelona School of Economics, 2026. BSc Economics, UNC Chapel Hill, 2023.</span></div>
+  <div><b>Interests</b><span>Causal inference and policy evaluation, networks, macro forecasting, machine learning.</span></div>
+  <div><b>Toolkit</b><span>R, Stata, Python, MATLAB, SQL, Quarto, LaTeX, Git.</span></div>
+  <a class="mf-all" href="about.qmd">More about me</a>
+</section>
+
 </div>
 
-</div>
-
-<script>
-{
-  const svg = document.getElementById('mf-net'), NS = 'http://www.w3.org/2000/svg';
-  const L = ['Jalisco', 'Michoacán', 'Guanajuato', 'Zacatecas', 'Oaxaca'];
-  const R = ['Illinois', 'California', 'Texas', 'Arizona', 'New York', 'Georgia'];
-  const ly = i => 60 + i * 70, ry = i => 50 + i * 60, LX = 110, RX = 520;
-  // [origin, destination, weight]; destination 0 is Illinois
-  const E = [[0,0,3],[0,1,3],[0,2,2],[1,0,3],[1,1,2],[1,4,1],[2,0,2],[2,2,3],[2,5,1],[3,0,2],[3,1,2],[3,2,1],[4,1,3],[4,4,1],[4,3,1]];
-  let h = `<text class="hd" x="${LX}" y="18" text-anchor="middle">Mexico</text><text class="hd" x="${RX}" y="18" text-anchor="middle">United States</text>`;
-  E.forEach(([a, b, w], i) => {
-    const d = `M${LX},${ly(a)} C${(LX + RX) / 2},${ly(a)} ${(LX + RX) / 2},${ry(b)} ${RX},${ry(b)}`;
-    h += `<path id="mf-e${i}" d="${d}" fill="none" style="stroke:${b === 0 ? 'var(--mf-red)' : 'var(--mf-blue)'};opacity:${b === 0 ? .85 : .4}" stroke-width="${w * 1.1}"/>`;
-  });
-  L.forEach((n, i) => h += `<circle cx="${LX}" cy="${ly(i)}" r="6" style="fill:var(--mf-ink)"/><text x="${LX - 14}" y="${ly(i) + 5}" text-anchor="end">${n}</text>`);
-  R.forEach((n, i) => h += `<circle cx="${RX}" cy="${ry(i)}" r="${i ? 6 : 9}" style="fill:${i ? 'var(--mf-ink)' : 'var(--mf-red)'}"/><text x="${RX + 16}" y="${ry(i) + 5}" class="${i ? '' : 'il'}">${n}</text>`);
-  h += '<g id="mf-pk"></g>';
-  svg.innerHTML = h;
-  const pk = document.getElementById('mf-pk');
-  const P = E.map(([a, b, w], i) => {
-    const p = document.getElementById('mf-e' + i), c = document.createElementNS(NS, 'circle');
-    c.setAttribute('r', b === 0 ? 4.5 : 3);
-    c.style.fill = b === 0 ? 'var(--mf-red)' : 'var(--mf-blue)';
-    pk.appendChild(c);
-    return [p, p.getTotalLength(), c, Math.random(), .00008 + w * .00002];
-  });
-  const still = matchMedia('(prefers-reduced-motion: reduce)');
-  function tick(t) {
-    for (const [p, len, c, o, v] of P) {
-      const f = still.matches ? .5 : ((t * v + o) % 1), q = p.getPointAtLength(f * len);
-      c.setAttribute('cx', q.x); c.setAttribute('cy', q.y);
-    }
-    if (!still.matches) requestAnimationFrame(tick);
-  }
-  requestAnimationFrame(tick);
-}
-</script>
+<script src="js/home.js"></script>
 ```

@@ -1,6 +1,6 @@
 ---
 title: "Analysis of Economic Strength and Standard of Living Across Voting Systems"
-description: "Evaluating the effectiveness of voting systems across the world"
+description: "How countries with different voting systems compare on economic strength and living standards."
 author:
   - Michael Fehl
   - Ibrahim Shakhtour

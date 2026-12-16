@@ -1,0 +1,26 @@
+---
+title: "Nowcasting and Forecasting GDP in South Korea"
+description: "A single-factor model on ten monthly indicators that tracks and forecasts South Korean GDP growth. With Francesco Zucca."
+date: 2026-06-01
+categories: [R, Time series]
+format:
+  html:
+    toc: false
+---
+
+With Francesco Zucca, for the Nowcasting and Forecasting course at the Barcelona School of Economics, June 2026.
+
+[Read the write-up (PDF)](SK_GDP.pdf)
+
+We assume South Korea's business cycle is driven by one latent factor and estimate it from ten indicators published by KOSIS, K-STAT and the Bank of Korea, from February 2001 to May 2026. The panel covers industrial production, services, construction, domestic shipments, employment, imports, memory chip exports, economic sentiment, the 5-year credit spread and GDP itself. GDP enters the panel directly, so the factor is anchored to the series we want to forecast. COVID-19 quarters are treated as missing so they do not dominate the factor.
+
+The model is estimated by maximum likelihood with the Kalman filter. In sample, the fitted series explains 73% of the variance of quarterly GDP growth (RMSE 0.42, correlation 0.86). Backward stepwise selection by BIC cuts the panel down to the six indicators of the Composite Coincident Index with almost no loss of fit.
+
+![Actual and fitted quarterly GDP growth, full ten-indicator model.](full_model.png){fig-alt="Line chart of actual and fitted South Korean quarterly GDP growth from 2000 to 2026. The fitted line follows the actual one closely, including the 2008 fall."}
+
+| Horizon | Full model | Selected model |
+|:--|--:|--:|
+| Next quarter | 0.54% | 0.61% |
+| Two quarters ahead | 0.97% | 1.01% |
+
+: Forecasts of quarterly GDP growth

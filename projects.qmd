@@ -1,14 +1,16 @@
 ---
 title: "Projects"
-description: "Research papers and applied projects in econometrics, networks and machine learning."
+description: "Papers and applied work in econometrics, forecasting, networks and machine learning."
 page-layout: article
 toc: false
 listing:
   - id: all-projects
     contents:
+      - projects/master_thesis/*.qmd
       - projects/shock_propagation/*.qmd
       - projects/kalman_filter/*.qmd
-      - projects/remittances/*.qmd
+      - projects/skorea_gdp/*.qmd
+      - projects/qje_replication/*.qmd
       - projects/car_crash/*.qmd
       - projects/games/*.qmd
       - projects/voting/*.qmd

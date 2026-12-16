@@ -1,7 +1,7 @@
 ---
 title: "Modeling the Impact: When Data Hits Hard"
 author: "Michael Fehl"
-description: "Predicting crash injury severity using penalized classification, kNN, & random forests on NHTSA microdata."
+description: "Predicting crash injury severity from NHTSA microdata with penalized classification, kNN and random forests."
 date: 2025-12-19
 featured: true
 completed: true

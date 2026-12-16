@@ -3,7 +3,7 @@ title: "The Kalman Filter under Misspecification"
 description: "Stress-testing the Stock and Watson business-cycle factor model under heavy-tailed errors and a missing second factor. With Francesco Zucca."
 date: 2026-05-04
 image: /images/kalman_filter.png
-categories: [Networks]
+categories: [R, Time series]
 completed: true
 featured: true
 format:
