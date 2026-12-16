@@ -1,6 +1,6 @@
 ---
 title: "Michael Fehl"
-subtitle: "Intern, SME financing team, OECD"
+subtitle: "SME and entrepreneurship financing team, OECD"
 image: images/profile_pic.jpg
 toc: false
 about:
@@ -22,24 +22,24 @@ about:
       href: cv.qmd
 ---
 
-I'm an intern in the SME financing team at the OECD Centre for Entrepreneurship, SMEs, Regions and Cities (CFE). Before that I did an MSc in Economics at the Barcelona School of Economics and a BSc in Economics at UNC Chapel Hill.
+I'm an intern on the SME and entrepreneurship financing team at the OECD Centre for Entrepreneurship, SMEs, Regions and Cities (CFE). I work on the flagship 2027 Financing SMEs and Entrepreneurs report, and on a new pilot programme that looks at how women-owned micro, small and medium enterprises (WMSMEs) get financing around the world.
 
-Most of my research asks how an economic shock in one place reaches people somewhere else. My master's thesis followed Hurricane Ian from Florida to Mexican towns through the remittances migrants send home. I also work on macro forecasting with dynamic factor models, and I care about how results are shown.
+Before the OECD I did an MSc in Economics at the Barcelona School of Economics and a BSc in Economics at UNC Chapel Hill. In Barcelona most of my research was about how a shock in one place reaches people somewhere else. My master's thesis followed Hurricane Ian from Florida to Mexican towns through the money migrants send home. I also worked on macro forecasting with dynamic factor models.
 
-Away from work I follow FC Barcelona, hike, lift, and cook a lot of Spanish and Italian food.
+Outside work I follow FC Barcelona, hike, lift, and cook a lot of Spanish and Italian food.
 
 ## Recent work
 
-- **Master's thesis:** how Hurricane Ian in Florida reduced remittances to Mexican municipalities, and how ties to Texas and California shaped the effect. PPML and event studies on Banco de México data.
-- **Kalman filter under misspecification:** testing the Stock and Watson factor model against heavy tails, skew and a missing factor, in R.
-- **Nowcasting South Korean GDP:** a single-factor model on ten monthly indicators from KOSIS, K-STAT and the Bank of Korea.
-- **Migration networks:** how the Illinois budget impasse reached Mexican towns through migrant networks.
+- **Master's thesis.** How Hurricane Ian cut remittances from Florida to Mexican municipalities, and what ties to Texas and California did to that drop. PPML event studies on Banco de México data.
+- **Kalman filter under misspecification.** We tested the Stock and Watson factor model with heavy tails, skew and a missing factor, in R.
+- **Nowcasting South Korean GDP.** A single-factor model built on ten monthly indicators from KOSIS, K-STAT and the Bank of Korea.
+- **Migration networks.** How the Illinois budget impasse reached Mexican towns through migrant networks.
 
 ## Research interests
 
-- Causal inference and policy evaluation
 - SME and entrepreneurship finance
-- Networks and spatial data
+- Causal inference and policy evaluation
+- Migration, networks and spatial data
 - Macro forecasting and nowcasting
 
 ## Toolkit
